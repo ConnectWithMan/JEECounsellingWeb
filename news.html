@@ -80,141 +80,143 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling 2027",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
-          }
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "url": "https://jeecounselling.com",
-          "name": "JEE Counselling",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          }
-        },
-        {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/news#webpage",
-          "url": "https://jeecounselling.com/news",
-          "name": "JEE 2027 News & Latest Updates – Exam Dates, NTA Circulars & Counselling Alerts",
-          "description": "Stay updated with latest JEE Main & JEE Advanced 2027 news: official NTA notifications, registration schedules, admit card alerts, syllabus changes, JoSAA & CSAB counselling rules, and cutoff insights.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling 2027",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "url": "https://jeecounselling.com",
+      "name": "JEE Counselling",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/news#webpage",
+      "url": "https://jeecounselling.com/news",
+      "name": "JEE 2027 News & Latest Updates – Exam Dates, NTA Circulars & Counselling Alerts",
+      "description": "Stay updated with latest JEE Main & JEE Advanced 2027 news: official NTA notifications, registration schedules, admit card alerts, syllabus changes, JoSAA & CSAB counselling rules, and cutoff insights.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/news#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
           },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/news#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "News & Updates",
-                "item": "https://jeecounselling.com/news"
-              }
-            ]
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "News & Updates",
+            "item": "https://jeecounselling.com/news"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://jeecounselling.com/news#collection",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/news#webpage"
+      },
+      "headline": "Latest JEE Main, JEE Advanced and JoSAA News 2027",
+      "description": "Curated stream of verified news, official public notices, and date schedules for engineering entrance aspirants.",
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": "Latest JEE News Items",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "JEE Main 2027 Session 1 Registration Schedule & NTA Information Bulletin",
+            "url": "https://jeecounselling.com/news#item-1"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JoSAA 2027 Physical Document Verification & Online Reporting Norms",
+            "url": "https://jeecounselling.com/news#item-2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "JEE Advanced 2027 Organizing IIT & Syllabus Weightage Guidelines",
+            "url": "https://jeecounselling.com/news#item-3"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/news#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/news#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where does NTA release official JEE Main 2027 news and notices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Official JEE Main notifications are published exclusively on the NTA JEE Main portal (jeemain.nta.nic.in) and the parent NTA site (nta.ac.in). JEE Counselling tracks these portals 24/7 to provide instant alerts and verified summaries."
           }
         },
         {
-          "@type": "CollectionPage",
-          "@id": "https://jeecounselling.com/news#collection",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/news#webpage"
-          },
-          "headline": "Latest JEE Main, JEE Advanced and JoSAA News 2027",
-          "description": "Curated stream of verified news, official public notices, and date schedules for engineering entrance aspirants.",
-          "mainEntity": {
-            "@type": "ItemList",
-            "name": "Latest JEE News Items",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "JEE Main 2027 Session 1 Registration Schedule & NTA Information Bulletin",
-                "url": "https://jeecounselling.com/news#item-1"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "JoSAA 2027 Physical Document Verification & Online Reporting Norms",
-                "url": "https://jeecounselling.com/news#item-2"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "JEE Advanced 2027 Organizing IIT & Syllabus Weightage Guidelines",
-                "url": "https://jeecounselling.com/news#item-3"
-              }
-            ]
+          "@type": "Question",
+          "name": "When will the JEE Main 2027 official notification be published?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NTA typically releases the official JEE Main Information Bulletin and opens Session 1 online registration around mid-to-late November. Exam dates are announced in the public circular."
           }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/news#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/news#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Where does NTA release official JEE Main 2027 news and notices?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Official JEE Main notifications are published exclusively on the NTA JEE Main portal (jeemain.nta.nic.in) and the parent NTA site (nta.ac.in). JEE Counselling tracks these portals 24/7 to provide instant alerts and verified summaries."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "When will the JEE Main 2027 official notification be published?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "NTA typically releases the official JEE Main Information Bulletin and opens Session 1 online registration around mid-to-late November. Exam dates are announced in the public circular."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How can I avoid fake circulars and rumors regarding JEE 2027 dates?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Always verify any viral notice against the official websites: jeemain.nta.nic.in, jeeadv.ac.in, and josaa.nic.in. Official notices always contain a public notice reference number, official seal, and date stamp."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Will there be any changes in the JEE Main 2027 exam pattern or syllabus?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The exam pattern features Paper 1 (B.E./B.Tech) with 75 questions totaling 300 marks (20 MCQs and 5 Numerical Value Questions per subject). Any rationalization in syllabus topics is published by NTA in the Information Brochure."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "When are JoSAA and CSAB counselling rules released?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "JoSAA Business Rules and seat matrix are generally published in May or June following the declaration of JEE Advanced results. CSAB releases its Special Round guidelines after the completion of JoSAA Round 6."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "How can I avoid fake circulars and rumors regarding JEE 2027 dates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Always verify any viral notice against the official websites: jeemain.nta.nic.in, jeeadv.ac.in, and josaa.nic.in. Official notices always contain a public notice reference number, official seal, and date stamp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will there be any changes in the JEE Main 2027 exam pattern or syllabus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The exam pattern features Paper 1 (B.E./B.Tech) with 75 questions totaling 300 marks (20 MCQs and 5 Numerical Value Questions per subject). Any rationalization in syllabus topics is published by NTA in the Information Brochure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When are JoSAA and CSAB counselling rules released?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JoSAA Business Rules and seat matrix are generally published in May or June following the declaration of JEE Advanced results. CSAB releases its Special Round guidelines after the completion of JoSAA Round 6."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1950,7 +1952,17 @@
         <div class="container">
             <div class="page-layout">
 
-                <!-- BREAKING NEWS TICKER -->
+                
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>Official Portal Tracker</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- BREAKING NEWS TICKER -->
                 <div class="breaking-alert-bar" role="alert">
                     <span class="breaking-badge"><i class="fas fa-bullhorn"></i> Breaking</span>
                     <div class="breaking-text">
@@ -2448,6 +2460,33 @@
                         <i class="fab fa-whatsapp" style="font-size: 1.25rem;"></i> Join Free Channel
                     </a>
                 </div>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official Exam & Counselling Notice Boards</h2>
+                    <p>Fake circulars and edited dates circulate widely during JEE season. Always verify any viral screenshot or social media claim directly on the official portals below:</p>
+                    <div class="sources-grid">
+                        <a href="https://nta.ac.in/NoticeBoardArchive" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA Public Notices<small>nta.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JEE Main Official<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeeadv.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JEE Advanced Official<small>jeeadv.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Official<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational resource and is not affiliated with NTA, JAB, JoSAA, CSAB, or the Ministry of Education. Read our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a> before final form or choice locking.
+                    </p>
+                </div>
+
 
                 <!-- RELATED ESSENTIAL RESOURCES -->
                 <div class="related-pages-card">
@@ -2490,7 +2529,23 @@
                 </div>
 
                 <!-- FREQUENTLY ASKED QUESTIONS (ACCORDION) -->
-                <div class="info-card" id="faqs">
+                
+                <!-- HOW TO VERIFY OFFICIAL NOTICES -->
+                <div class="info-card" id="verify-notices">
+                    <div class="info-card-header">
+                        <div class="icon-wrap icon-orange"><i class="fas fa-check-circle"></i></div>
+                        <h2>How to Spot Fake JEE Circulars &amp; Verify Official Updates</h2>
+                    </div>
+                    <div class="info-card-body">
+                        <p>Every year, edited PDFs announcing fake exam postponements or early result links circulate on messaging apps. Follow this 3-step verification check before acting on any update:</p>
+                        <ul>
+                            <li><strong>Check the Domain Extension:</strong> Official Indian exam and counselling portals always end in <code>.nic.in</code> or <code>.ac.in</code> (e.g., <code>jeemain.nta.nic.in</code>, <code>jeeadv.ac.in</code>, <code>josaa.nic.in</code>, <code>csab.nic.in</code>). Never enter your application number or password on third-party lookalike domains.</li>
+                            <li><strong>Match the Public Notice Number:</strong> Every genuine NTA circular carries a dated Public Notice header listed in the "Latest News" / "Public Notices" archive on <code>nta.ac.in</code>.</li>
+                            <li><strong>Cross-Check Login Dashboards:</strong> Admit cards, city intimation slips, response sheets, and seat allotment results are always released inside your official candidate login portal—never via WhatsApp PDFs or SMS payment links.</li>
+                        </ul>
+                    </div>
+                </div>
+<div class="info-card" id="faqs">
                     <div class="info-card-header">
                         <div class="icon-wrap icon-blue"><i class="fas fa-question-circle"></i></div>
                         <h2>Frequently Asked Questions About JEE 2027 News</h2>

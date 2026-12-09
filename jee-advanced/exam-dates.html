@@ -50,7 +50,7 @@
     <meta property="og:site_name" content="JEE Counselling" />
     <meta property="og:locale" content="en_IN" />
     <meta property="article:published_time" content="2026-01-01T00:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-07-23T00:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-09T11:20:00+05:30" />
     <meta property="article:section" content="JEE Advanced" />
 
     <!-- Twitter Card -->
@@ -84,160 +84,161 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "url": "https://jeecounselling.com",
+      "name": "JEE Counselling",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/jee-advanced/exam-dates#webpage",
+      "url": "https://jeecounselling.com/jee-advanced/exam-dates",
+      "name": "JEE Advanced Exam Dates 2027: Schedule, Shift Hours & Result Timeline",
+      "description": "Comprehensive JEE Advanced 2027 exam dates, shift hours for Paper 1 and Paper 2, application deadlines, answer key release dates, and JoSAA counselling start dates.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/jee-advanced/exam-dates#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JEE Advanced",
+            "item": "https://jeecounselling.com/jee-advanced"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Exam Dates",
+            "item": "https://jeecounselling.com/jee-advanced/exam-dates"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jeecounselling.com/jee-advanced/exam-dates#article",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-advanced/exam-dates#webpage"
+      },
+      "headline": "JEE Advanced Exam Dates 2027: Full Official Timeline & Shift Schedule",
+      "description": "Complete breakdown of JEE Advanced 2027 dates including registration portal opening, Paper 1 & Paper 2 shift timings, provisional key feedback window, and result date.",
+      "url": "https://jeecounselling.com/jee-advanced/exam-dates",
+      "datePublished": "2026-01-01T00:00:00+05:30",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jeecounselling.com/jee-advanced/exam-dates#webpage"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/jee-advanced.webp"
+      }
+    },
+    {
+      "@type": "Event",
+      "@id": "https://jeecounselling.com/jee-advanced/exam-dates#event-examday",
+      "name": "JEE Advanced 2027 Examination",
+      "startDate": "2027-05-16T09:00:00+05:30",
+      "endDate": "2027-05-16T17:30:00+05:30",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "Designated IIT Exam Centres Across India",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "IN"
+        }
+      },
+      "organizer": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "description": "JEE Advanced 2027 examination consisting of two compulsory papers (Paper 1 & Paper 2)."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/jee-advanced/exam-dates#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-advanced/exam-dates#webpage"
+      },
+      "mainEntity": [
         {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
+          "@type": "Question",
+          "name": "When will JEE Advanced 2027 be conducted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JEE Advanced 2027 is expected to take place on Sunday, May 16, 2027. Both Paper 1 and Paper 2 are conducted on the same day."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "url": "https://jeecounselling.com",
-          "name": "JEE Counselling",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
+          "@type": "Question",
+          "name": "What are the shift timings for JEE Advanced Paper 1 and Paper 2?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Paper 1 is conducted from 09:00 AM to 12:00 PM IST (Morning Shift), and Paper 2 is conducted from 02:30 PM to 05:30 PM IST (Afternoon Shift). Appearing in both papers is compulsory."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/jee-advanced/exam-dates#webpage",
-          "url": "https://jeecounselling.com/jee-advanced/exam-dates",
-          "name": "JEE Advanced Exam Dates 2027: Schedule, Shift Hours & Result Timeline",
-          "description": "Comprehensive JEE Advanced 2027 exam dates, shift hours for Paper 1 and Paper 2, application deadlines, answer key release dates, and JoSAA counselling start dates.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
-          },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/jee-advanced/exam-dates#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "JEE Advanced",
-                "item": "https://jeecounselling.com/jee-advanced"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Exam Dates",
-                "item": "https://jeecounselling.com/jee-advanced/exam-dates"
-              }
-            ]
+          "@type": "Question",
+          "name": "When will the registration for JEE Advanced 2027 open?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Online registration for JEE Advanced 2027 is scheduled to open in the third week of April 2027, immediately following the declaration of JEE Main Session 2 All India Ranks."
           }
         },
         {
-          "@type": "Article",
-          "@id": "https://jeecounselling.com/jee-advanced/exam-dates#article",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-advanced/exam-dates#webpage"
-          },
-          "headline": "JEE Advanced Exam Dates 2027: Full Official Timeline & Shift Schedule",
-          "description": "Complete breakdown of JEE Advanced 2027 dates including registration portal opening, Paper 1 & Paper 2 shift timings, provisional key feedback window, and result date.",
-          "url": "https://jeecounselling.com/jee-advanced/exam-dates",
-          "datePublished": "2026-01-01T00:00:00+05:30",
-          "dateModified": "2026-07-23T00:00:00+05:30",
-          "author": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://jeecounselling.com/jee-advanced/exam-dates#webpage"
-          },
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/jee-advanced.webp"
+          "@type": "Question",
+          "name": "When will the JEE Advanced 2027 results be declared?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The results for JEE Advanced 2027 alongside the final answer keys are projected to be declared on Monday, May 31, 2027."
           }
         },
         {
-          "@type": "Event",
-          "@id": "https://jeecounselling.com/jee-advanced/exam-dates#event-examday",
-          "name": "JEE Advanced 2027 Examination",
-          "startDate": "2027-05-16T09:00:00+05:30",
-          "endDate": "2027-05-16T17:30:00+05:30",
-          "eventStatus": "https://schema.org/EventScheduled",
-          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-          "location": {
-            "@type": "Place",
-            "name": "Designated IIT Exam Centres Across India",
-            "address": {
-              "@type": "PostalAddress",
-              "addressCountry": "IN"
-            }
-          },
-          "organizer": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "description": "JEE Advanced 2027 examination consisting of two compulsory papers (Paper 1 & Paper 2)."
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/jee-advanced/exam-dates#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-advanced/exam-dates#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "When will JEE Advanced 2027 be conducted?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "JEE Advanced 2027 is expected to take place on Sunday, May 16, 2027. Both Paper 1 and Paper 2 are conducted on the same day."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What are the shift timings for JEE Advanced Paper 1 and Paper 2?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Paper 1 is conducted from 09:00 AM to 12:00 PM IST (Morning Shift), and Paper 2 is conducted from 02:30 PM to 05:30 PM IST (Afternoon Shift). Appearing in both papers is compulsory."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "When will the registration for JEE Advanced 2027 open?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Online registration for JEE Advanced 2027 is scheduled to open in the third week of April 2027, immediately following the declaration of JEE Main Session 2 All India Ranks."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "When will the JEE Advanced 2027 results be declared?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The results for JEE Advanced 2027 alongside the final answer keys are projected to be declared on Monday, May 31, 2027."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the Architecture Aptitude Test (AAT) date?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Registration for AAT 2027 opens immediately after JEE Advanced result declaration in late May 2027, with the AAT exam held in early June 2027."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "What is the Architecture Aptitude Test (AAT) date?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Registration for AAT 2027 opens immediately after JEE Advanced result declaration in late May 2027, with the AAT exam held in early June 2027."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1280,7 +1281,17 @@
         <div class="container">
             <div class="page-layout">
 
-                <!-- 1. OFFICIAL TIMELINE TABLE -->
+                
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>JAB JEE Advanced Information Brochure</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- 1. OFFICIAL TIMELINE TABLE -->
                 <div class="info-card" id="official-timeline">
                     <div class="info-card-header">
                         <div class="icon-wrap icon-orange"><i class="fas fa-calendar-alt"></i></div>
@@ -1602,6 +1613,49 @@
                         </div>
                     </div>
                 </div>
+                <!-- 45-DAY SPRINT TIMELINE -->
+                <div class="info-card" id="sprint-roadmap">
+                    <div class="info-card-header">
+                        <div class="icon-wrap icon-teal"><i class="fas fa-calendar-check"></i></div>
+                        <h2>Post-JEE Main to JEE Advanced: 45-Day Transition &amp; JoSAA Timeline</h2>
+                    </div>
+                    <div class="info-card-body">
+                        <p>The gap between JEE Main Session 2 (early April) and JEE Advanced (mid-to-late May) is short and intense. Structure your final 6 weeks carefully:</p>
+                        <ul>
+                            <li><strong>Weeks 1–2 (Post-Session 2):</strong> Complete topics exclusive to JEE Advanced (e.g., Qualitative Salt Analysis, Solid State, Surface Chemistry, Thermal Physics depth) and solve past 10 years of IIT-JEE / JEE Advanced PYQs.</li>
+                            <li><strong>Weeks 3–5 (Stamina Conditioning):</strong> Take at least 6–8 <strong>full 6-hour mock tests</strong> (Paper 1 at 9 AM, Paper 2 at 2:30 PM) to train mental endurance for the afternoon shift.</li>
+                            <li><strong>Early June (Result to JoSAA):</strong> Immediately after JEE Advanced results, JoSAA choice filling opens within 24–48 hours—have your IIT/NIT preference list drafted before result day.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official JAB &amp; IIT Admission Sources</h2>
+                    <p>Registration windows, exam dates, response sheet releases, and AAT schedules are tracked against the official JAB JEE Advanced calendar.</p>
+                    <div class="sources-grid">
+                        <a href="https://jeeadv.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JEE Advanced Portal<small>jeeadv.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Official Portal<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA JEE Main Portal<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://www.education.gov.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>Ministry of Education<small>education.gov.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational portal and is not affiliated with JAB, any IIT, NTA, JoSAA, or the Ministry of Education. Review our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a>.
+                    </p>
+                </div>
+
+
 
                 <!-- RELATED PAGES -->
                 <div class="related-pages-card" id="related-pages">

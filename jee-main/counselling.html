@@ -49,7 +49,7 @@
     <meta property="og:site_name" content="JEE Counselling" />
     <meta property="og:locale" content="en_IN" />
     <meta property="article:published_time" content="2026-01-01T00:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-09-17T00:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-09T11:20:00+05:30" />
     <meta property="article:section" content="JEE Main" />
     <meta property="article:tag" content="JEE Main Counselling 2027" />
     <meta property="article:tag" content="JoSAA Counselling" />
@@ -86,214 +86,215 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "url": "https://jeecounselling.com",
+      "name": "JEE Counselling",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/jee-main/counselling#webpage",
+      "url": "https://jeecounselling.com/jee-main/counselling",
+      "name": "JEE Main Counselling 2027 – JoSAA, CSAB, Dates, Process, Seat Matrix & Cutoff",
+      "description": "Comprehensive guide to JEE Main Counselling 2027: JoSAA & CSAB registration, counselling schedule, step-by-step choice filling, seat matrix, NIT/IIIT cutoffs, document checklist, and freeze/float rules.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/jee-main/counselling#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JEE Main 2027",
+            "item": "https://jeecounselling.com/jee-main"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Counselling",
+            "item": "https://jeecounselling.com/jee-main/counselling"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jeecounselling.com/jee-main/counselling#article",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-main/counselling#webpage"
+      },
+      "headline": "JEE Main Counselling 2027 – Complete Guide to JoSAA, CSAB, Seat Allocation & Cutoffs",
+      "description": "Complete guide to JEE Main 2027 Counselling process covering JoSAA, CSAB special rounds, eligibility criteria, choice filling strategy, seat matrix, and document verification.",
+      "url": "https://jeecounselling.com/jee-main/counselling",
+      "datePublished": "2026-01-01T00:00:00+05:30",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jeecounselling.com/jee-main/counselling#webpage"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/jee-main.webp"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://jeecounselling.com/jee-main/counselling#howto-counselling",
+      "name": "How to Participate in JEE Main 2027 Counselling (JoSAA & CSAB)",
+      "description": "Step-by-step procedure for registration, choice filling, locking, seat acceptance, and reporting in JEE Main counselling.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-main/counselling#webpage"
+      },
+      "step": [
         {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
+          "@type": "HowToStep",
+          "name": "Register on Official JoSAA Portal",
+          "text": "Log in to josaa.nic.in using your JEE Main Application Number and Password. Verify personal and academic details."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Fill and Arrange Choices",
+          "text": "Select institutes (NITs, IIITs, GFTIs) and academic branches in order of your actual preference. Add as many choices as possible."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Review Mock Seat Allotments",
+          "text": "Check Mock Allotment 1 and 2 results to gauge your allotment probability and adjust choice priorities before the locking deadline."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Lock Choices",
+          "text": "Lock your filled choices before the final deadline. If not locked manually, last saved choices lock automatically."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Check Round-Wise Allotment",
+          "text": "View your seat allotment result in each round. If allotted a seat, download the provisional allotment letter."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Choose Willingness (Freeze, Float, or Slide)",
+          "text": "Select Freeze to confirm the seat, Float to upgrade across any higher choice, or Slide to upgrade within the same institute."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Pay Seat Acceptance Fee & Upload Documents",
+          "text": "Pay SAF online (₹35,000 for GEN/OBC, ₹17,500 for SC/ST/PwD) and upload required certificates for online verification."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Respond to Verifying Officer Queries",
+          "text": "Monitor candidate portal daily during verification and promptly clarify any document discrepancies raised by the reporting authority."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/jee-main/counselling#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-main/counselling#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between JoSAA and CSAB counselling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JoSAA (Joint Seat Allocation Authority) conducts initial centralized counselling rounds (usually 5 to 6 rounds) for IITs, NITs, IIITs, and GFTIs based on JEE Main and JEE Advanced ranks. CSAB (Central Seat Allocation Board) conducts special spot rounds specifically to fill vacant seats remaining in NITs, IIITs, and GFTIs after all JoSAA rounds conclude. CSAB does not allot seats in IITs."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "url": "https://jeecounselling.com",
-          "name": "JEE Counselling",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
+          "@type": "Question",
+          "name": "What is the minimum eligibility criteria to participate in JoSAA for NITs and IIITs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Candidates must have secured a valid JEE Main All India Rank (AIR) in Paper 1 (B.Tech) or Paper 2 (B.Arch/B.Plan). Additionally, candidates must satisfy the 75% aggregate criteria in Class 12 (65% for SC, ST, and PwD candidates) or be within the top 20 percentile of their respective board."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/jee-main/counselling#webpage",
-          "url": "https://jeecounselling.com/jee-main/counselling",
-          "name": "JEE Main Counselling 2027 – JoSAA, CSAB, Dates, Process, Seat Matrix & Cutoff",
-          "description": "Comprehensive guide to JEE Main Counselling 2027: JoSAA & CSAB registration, counselling schedule, step-by-step choice filling, seat matrix, NIT/IIIT cutoffs, document checklist, and freeze/float rules.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
-          },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/jee-main/counselling#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "JEE Main 2027",
-                "item": "https://jeecounselling.com/jee-main"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Counselling",
-                "item": "https://jeecounselling.com/jee-main/counselling"
-              }
-            ]
+          "@type": "Question",
+          "name": "What is the difference between Freeze, Float, and Slide in JoSAA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Freeze means you accept the allotted seat permanently and do not wish to participate in subsequent rounds. Float means you accept the current seat but remain open to upgrading to any higher preference program in any institute in subsequent rounds. Slide means you accept the current seat but wish to upgrade only to a higher preference program within the same allotted institute."
           }
         },
         {
-          "@type": "Article",
-          "@id": "https://jeecounselling.com/jee-main/counselling#article",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-main/counselling#webpage"
-          },
-          "headline": "JEE Main Counselling 2027 – Complete Guide to JoSAA, CSAB, Seat Allocation & Cutoffs",
-          "description": "Complete guide to JEE Main 2027 Counselling process covering JoSAA, CSAB special rounds, eligibility criteria, choice filling strategy, seat matrix, and document verification.",
-          "url": "https://jeecounselling.com/jee-main/counselling",
-          "datePublished": "2026-01-01T00:00:00+05:30",
-          "dateModified": "2026-09-17T00:00:00+05:30",
-          "author": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://jeecounselling.com/jee-main/counselling#webpage"
-          },
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/jee-main.webp"
+          "@type": "Question",
+          "name": "How does Home State (HS) vs Other State (OS) quota work in NITs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In all 31 NITs, 50% of seats are reserved for Home State (HS) candidates who passed their Class 12 qualifying examination from that state, while the remaining 50% seats are open to candidates from Other States (OS). IIITs and GFTIs generally admit candidates on an All India Quota (AI) basis without state quotas."
           }
         },
         {
-          "@type": "HowTo",
-          "@id": "https://jeecounselling.com/jee-main/counselling#howto-counselling",
-          "name": "How to Participate in JEE Main 2027 Counselling (JoSAA & CSAB)",
-          "description": "Step-by-step procedure for registration, choice filling, locking, seat acceptance, and reporting in JEE Main counselling.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-main/counselling#webpage"
-          },
-          "step": [
-            {
-              "@type": "HowToStep",
-              "name": "Register on Official JoSAA Portal",
-              "text": "Log in to josaa.nic.in using your JEE Main Application Number and Password. Verify personal and academic details."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Fill and Arrange Choices",
-              "text": "Select institutes (NITs, IIITs, GFTIs) and academic branches in order of your actual preference. Add as many choices as possible."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Review Mock Seat Allotments",
-              "text": "Check Mock Allotment 1 and 2 results to gauge your allotment probability and adjust choice priorities before the locking deadline."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Lock Choices",
-              "text": "Lock your filled choices before the final deadline. If not locked manually, last saved choices lock automatically."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Check Round-Wise Allotment",
-              "text": "View your seat allotment result in each round. If allotted a seat, download the provisional allotment letter."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Choose Willingness (Freeze, Float, or Slide)",
-              "text": "Select Freeze to confirm the seat, Float to upgrade across any higher choice, or Slide to upgrade within the same institute."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Pay Seat Acceptance Fee & Upload Documents",
-              "text": "Pay SAF online (₹35,000 for GEN/OBC, ₹17,500 for SC/ST/PwD) and upload required certificates for online verification."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Respond to Verifying Officer Queries",
-              "text": "Monitor candidate portal daily during verification and promptly clarify any document discrepancies raised by the reporting authority."
-            }
-          ]
+          "@type": "Question",
+          "name": "Can I participate in CSAB Special Rounds if I already got a seat in JoSAA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Candidates who accepted and retained a seat in an NIT, IIIT, or GFTI during JoSAA can still participate in CSAB Special Rounds. If a higher choice seat is allotted in CSAB, the previous JoSAA seat is automatically cancelled and the Seat Acceptance Fee is adjusted."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/jee-main/counselling#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-main/counselling#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is the difference between JoSAA and CSAB counselling?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "JoSAA (Joint Seat Allocation Authority) conducts initial centralized counselling rounds (usually 5 to 6 rounds) for IITs, NITs, IIITs, and GFTIs based on JEE Main and JEE Advanced ranks. CSAB (Central Seat Allocation Board) conducts special spot rounds specifically to fill vacant seats remaining in NITs, IIITs, and GFTIs after all JoSAA rounds conclude. CSAB does not allot seats in IITs."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the minimum eligibility criteria to participate in JoSAA for NITs and IIITs?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Candidates must have secured a valid JEE Main All India Rank (AIR) in Paper 1 (B.Tech) or Paper 2 (B.Arch/B.Plan). Additionally, candidates must satisfy the 75% aggregate criteria in Class 12 (65% for SC, ST, and PwD candidates) or be within the top 20 percentile of their respective board."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the difference between Freeze, Float, and Slide in JoSAA?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Freeze means you accept the allotted seat permanently and do not wish to participate in subsequent rounds. Float means you accept the current seat but remain open to upgrading to any higher preference program in any institute in subsequent rounds. Slide means you accept the current seat but wish to upgrade only to a higher preference program within the same allotted institute."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How does Home State (HS) vs Other State (OS) quota work in NITs?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "In all 31 NITs, 50% of seats are reserved for Home State (HS) candidates who passed their Class 12 qualifying examination from that state, while the remaining 50% seats are open to candidates from Other States (OS). IIITs and GFTIs generally admit candidates on an All India Quota (AI) basis without state quotas."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I participate in CSAB Special Rounds if I already got a seat in JoSAA?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Candidates who accepted and retained a seat in an NIT, IIIT, or GFTI during JoSAA can still participate in CSAB Special Rounds. If a higher choice seat is allotted in CSAB, the previous JoSAA seat is automatically cancelled and the Seat Acceptance Fee is adjusted."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the Seat Acceptance Fee (SAF) in JoSAA 2027?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The Seat Acceptance Fee (SAF) in JoSAA is ₹35,000 for General, GEN-EWS, and OBC-NCL candidates, and ₹17,500 for SC, ST, and PwD candidates. This fee is adjusted against the institute tuition fee upon final admission."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What happens if my documents are rejected during JoSAA online verification?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "If a document discrepancy is detected, the verification officer raises a query in your candidate portal with a deadline to respond (usually 24 hours). If you fail to respond or produce a valid certificate (such as an OBC-NCL or EWS certificate), your category may be converted to General (OPEN), or the seat may be cancelled for that round and reallocated under eligible criteria."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I change my choices after locking them in JoSAA?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. Once choices are locked by you or auto-locked on the deadline, you cannot add, delete, or rearrange choices for any subsequent JoSAA rounds. However, candidates participating in CSAB Special Rounds must fill fresh choices entirely."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "What is the Seat Acceptance Fee (SAF) in JoSAA 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Seat Acceptance Fee (SAF) in JoSAA is ₹35,000 for General, GEN-EWS, and OBC-NCL candidates, and ₹17,500 for SC, ST, and PwD candidates. This fee is adjusted against the institute tuition fee upon final admission."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if my documents are rejected during JoSAA online verification?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If a document discrepancy is detected, the verification officer raises a query in your candidate portal with a deadline to respond (usually 24 hours). If you fail to respond or produce a valid certificate (such as an OBC-NCL or EWS certificate), your category may be converted to General (OPEN), or the seat may be cancelled for that round and reallocated under eligible criteria."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change my choices after locking them in JoSAA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Once choices are locked by you or auto-locked on the deadline, you cannot add, delete, or rearrange choices for any subsequent JoSAA rounds. However, candidates participating in CSAB Special Rounds must fill fresh choices entirely."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1415,11 +1416,21 @@
     <main class="page-body" itemscope itemtype="https://schema.org/Article">
         <meta itemprop="headline" content="JEE Main Counselling 2027 – Complete Guide to JoSAA & CSAB">
         <meta itemprop="datePublished" content="2026-01-01">
-        <meta itemprop="dateModified" content="2026-09-17">
+        <meta itemprop="dateModified" content="2026-12-09">
         <div class="container">
             <div class="page-layout">
 
-                <!-- MAIN CONTENT -->
+                
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>NTA JEE Main Information Bulletin</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- MAIN CONTENT -->
                 <div>
 
                     <!-- 1. OVERVIEW -->
@@ -2061,6 +2072,33 @@
                             </div>
                         </div>
                     </div>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official NTA Sources &amp; Editorial Note</h2>
+                    <p>Post-JEE Main counselling pathways—including JoSAA, CSAB, and state-level admissions—are verified against official central and state admission authority portals.</p>
+                    <div class="sources-grid">
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA JEE Main Portal<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://nta.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA Public Notices<small>nta.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Counselling Portal<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://csab.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>CSAB Special Rounds<small>csab.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational portal and is not affiliated with NTA, JoSAA, CSAB, or the Ministry of Education. Review our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a>.
+                    </p>
+                </div>
+
 
                     <!-- 11. RELATED PAGES -->
                     <div class="related-pages-card" id="related-pages">
@@ -2116,6 +2154,34 @@
                             </a>
                         </div>
                     </div>
+                <!-- CENTRAL VS STATE COUNSELLING PATHWAYS -->
+                <div class="info-card" id="state-vs-central-counselling">
+                    <div class="info-card-header">
+                        <div class="icon-wrap icon-teal"><i class="fas fa-route"></i></div>
+                        <h2>JoSAA &amp; CSAB vs Top State Counselling Boards Using JEE Main Rank</h2>
+                    </div>
+                    <div class="info-card-body">
+                        <p>Your JEE Main 2027 CRL rank opens doors far beyond NITs and IIITs. Several premier state universities and government colleges conduct <strong>separate counselling</strong> outside JoSAA:</p>
+                        <div class="table-scroll">
+                            <table class="styled-table">
+                                <thead>
+                                    <tr>
+                                        <th>Counselling Body</th>
+                                        <th>Top Participating Institutes</th>
+                                        <th>Home State / Domicile Quota</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td><strong>JoSAA &amp; CSAB</strong></td><td>32 NITs, 26 IIITs, 40 GFTIs (plus 23 IITs via JEE Advanced)</td><td>50% HS / 50% OS in NITs; 100% All-India in IIITs</td></tr>
+                                    <tr><td><strong>JAC Delhi</strong></td><td>DTU, NSUT, IIIT-Delhi, IGDTUW, DSEU</td><td>85% Delhi Region (Class 12 from Delhi) / 15% Outside Delhi</td></tr>
+                                    <tr><td><strong>UPTAC (AKTU)</strong></td><td>IET Lucknow, KNIT Sultanpur, BIET Jhansi, HBTU (separate)</td><td>85% UP Domicile / Class 12 from UP</td></tr>
+                                    <tr><td><strong>MPDTE / REAP / HSTES</strong></td><td>SGSITS Indore, IET DAVV, MBM Jodhpur, YMCA Faridabad</td><td>State domicile preference with All-India seats</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
 
                     <!-- 12. FAQS -->
                     <div class="info-card" id="faqs">

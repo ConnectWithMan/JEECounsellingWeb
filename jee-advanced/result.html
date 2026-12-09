@@ -49,7 +49,7 @@
     <meta property="og:site_name" content="JEE Counselling" />
     <meta property="og:locale" content="en_IN" />
     <meta property="article:published_time" content="2026-01-01T00:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-08-15T00:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-09T11:20:00+05:30" />
     <meta property="article:section" content="JEE Advanced" />
 
     <!-- Twitter Card -->
@@ -82,175 +82,176 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "url": "https://jeecounselling.com",
+      "name": "JEE Counselling",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/jee-advanced/result#webpage",
+      "url": "https://jeecounselling.com/jee-advanced/result",
+      "name": "JEE Advanced Result 2027: Scorecard, Final Answer Key, Qualifying Cutoffs & IIT AIR Rank List",
+      "description": "Download official JEE Advanced 2027 Result and rank card. Check Paper 1 and 2 scoring, marks vs rank, minimum qualifying subject-wise cutoffs, Common Rank List (CRL), and category ranks.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/jee-advanced/result#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JEE Advanced",
+            "item": "https://jeecounselling.com/jee-advanced"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Result",
+            "item": "https://jeecounselling.com/jee-advanced/result"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jeecounselling.com/jee-advanced/result#article",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-advanced/result#webpage"
+      },
+      "headline": "JEE Advanced Result 2027: Scorecard Download, Marks vs Rank, Qualifying Cutoffs & JoSAA Allocation",
+      "description": "Complete breakdown of JEE Advanced 2027 Result: how to download scorecard, understanding subject-wise minimum qualifying criteria, marks vs rank matrix, and IIT choice filling.",
+      "url": "https://jeecounselling.com/jee-advanced/result",
+      "datePublished": "2026-01-01T00:00:00+05:30",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jeecounselling.com/jee-advanced/result#webpage"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/jee-advanced.webp"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://jeecounselling.com/jee-advanced/result#howto-check-result",
+      "name": "How to Check & Download JEE Advanced 2027 Result and Rank Card",
+      "description": "Step-by-step instructions to check and download your official JEE Advanced 2027 Scorecard from the IIT portal.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-advanced/result#webpage"
+      },
+      "step": [
         {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
+          "@type": "HowToStep",
+          "name": "Visit JEE Advanced Portal",
+          "text": "Go to the official IIT examination website at jeeadv.ac.in."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Access Result Portal",
+          "text": "Click on the headline link 'JEE (Advanced) 2027 Result Declared - View Scorecard'."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Enter Candidate Credentials",
+          "text": "Enter your JEE Advanced Roll Number, Date of Birth (DD/MM/YYYY), and registered 10-digit Mobile Number."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "View Scores and Ranks",
+          "text": "Review your subject-wise marks in Paper 1 and Paper 2, Aggregate Total, CRL Rank, and Category Rank."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Download Scorecard PDF",
+          "text": "Print and save multiple copies of your official rank card for JoSAA seat allocation."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/jee-advanced/result#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-advanced/result#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are the minimum qualifying marks required to get a rank in JEE Advanced 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Candidates must achieve both: (1) Minimum percentage of marks in each subject (Physics, Chemistry, Math - typically 10% for General CRL, 9% for OBC/EWS, 5% for SC/ST/PwD), and (2) Minimum aggregate percentage of marks (typically 35% for General CRL, 31.5% for OBC/EWS, 17.5% for SC/ST/PwD)."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "url": "https://jeecounselling.com",
-          "name": "JEE Counselling",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
+          "@type": "Question",
+          "name": "If I only appear for Paper 1 of JEE Advanced, will my result be evaluated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, it is strictly mandatory to appear for both Paper 1 and Paper 2. Candidates who appear for only one paper will be marked absent and disqualified; their results will not be evaluated."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/jee-advanced/result#webpage",
-          "url": "https://jeecounselling.com/jee-advanced/result",
-          "name": "JEE Advanced Result 2027: Scorecard, Final Answer Key, Qualifying Cutoffs & IIT AIR Rank List",
-          "description": "Download official JEE Advanced 2027 Result and rank card. Check Paper 1 and 2 scoring, marks vs rank, minimum qualifying subject-wise cutoffs, Common Rank List (CRL), and category ranks.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
-          },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/jee-advanced/result#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "JEE Advanced",
-                "item": "https://jeecounselling.com/jee-advanced"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Result",
-                "item": "https://jeecounselling.com/jee-advanced/result"
-              }
-            ]
+          "@type": "Question",
+          "name": "What is the tie-breaking rule in JEE Advanced 2027 if two candidates have the same aggregate marks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If two or more candidates obtain the same total aggregate marks, ties are broken by: 1. Higher positive marks scored, 2. Higher marks in Mathematics, 3. Higher marks in Physics, 4. Higher marks in Chemistry. If a tie persists, both candidates are awarded the same rank."
           }
         },
         {
-          "@type": "Article",
-          "@id": "https://jeecounselling.com/jee-advanced/result#article",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-advanced/result#webpage"
-          },
-          "headline": "JEE Advanced Result 2027: Scorecard Download, Marks vs Rank, Qualifying Cutoffs & JoSAA Allocation",
-          "description": "Complete breakdown of JEE Advanced 2027 Result: how to download scorecard, understanding subject-wise minimum qualifying criteria, marks vs rank matrix, and IIT choice filling.",
-          "url": "https://jeecounselling.com/jee-advanced/result",
-          "datePublished": "2026-01-01T00:00:00+05:30",
-          "dateModified": "2026-08-15T00:00:00+05:30",
-          "author": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://jeecounselling.com/jee-advanced/result#webpage"
-          },
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/jee-advanced.webp"
+          "@type": "Question",
+          "name": "How can I register for the Architecture Aptitude Test (AAT) after results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Candidates who qualify in JEE Advanced 2027 can register for AAT 2027 on jeeadv.ac.in immediately after result declaration for admission to B.Arch programs at IIT Roorkee, IIT Kharagpur, and IIT (BHU) Varanasi."
           }
         },
         {
-          "@type": "HowTo",
-          "@id": "https://jeecounselling.com/jee-advanced/result#howto-check-result",
-          "name": "How to Check & Download JEE Advanced 2027 Result and Rank Card",
-          "description": "Step-by-step instructions to check and download your official JEE Advanced 2027 Scorecard from the IIT portal.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-advanced/result#webpage"
-          },
-          "step": [
-            {
-              "@type": "HowToStep",
-              "name": "Visit JEE Advanced Portal",
-              "text": "Go to the official IIT examination website at jeeadv.ac.in."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Access Result Portal",
-              "text": "Click on the headline link 'JEE (Advanced) 2027 Result Declared - View Scorecard'."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Enter Candidate Credentials",
-              "text": "Enter your JEE Advanced Roll Number, Date of Birth (DD/MM/YYYY), and registered 10-digit Mobile Number."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "View Scores and Ranks",
-              "text": "Review your subject-wise marks in Paper 1 and Paper 2, Aggregate Total, CRL Rank, and Category Rank."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Download Scorecard PDF",
-              "text": "Print and save multiple copies of your official rank card for JoSAA seat allocation."
-            }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/jee-advanced/result#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-advanced/result#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What are the minimum qualifying marks required to get a rank in JEE Advanced 2027?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Candidates must achieve both: (1) Minimum percentage of marks in each subject (Physics, Chemistry, Math - typically 10% for General CRL, 9% for OBC/EWS, 5% for SC/ST/PwD), and (2) Minimum aggregate percentage of marks (typically 35% for General CRL, 31.5% for OBC/EWS, 17.5% for SC/ST/PwD)."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "If I only appear for Paper 1 of JEE Advanced, will my result be evaluated?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No, it is strictly mandatory to appear for both Paper 1 and Paper 2. Candidates who appear for only one paper will be marked absent and disqualified; their results will not be evaluated."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the tie-breaking rule in JEE Advanced 2027 if two candidates have the same aggregate marks?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "If two or more candidates obtain the same total aggregate marks, ties are broken by: 1. Higher positive marks scored, 2. Higher marks in Mathematics, 3. Higher marks in Physics, 4. Higher marks in Chemistry. If a tie persists, both candidates are awarded the same rank."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How can I register for the Architecture Aptitude Test (AAT) after results?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Candidates who qualify in JEE Advanced 2027 can register for AAT 2027 on jeeadv.ac.in immediately after result declaration for admission to B.Arch programs at IIT Roorkee, IIT Kharagpur, and IIT (BHU) Varanasi."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Will physical rank cards be sent by post to my address?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No, IIT conducting authorities do not send physical rank cards by post. You must download the digital scorecard from jeeadv.ac.in and print it."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Will physical rank cards be sent by post to my address?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, IIT conducting authorities do not send physical rank cards by post. You must download the digital scorecard from jeeadv.ac.in and print it."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1064,7 +1065,17 @@
     <main class="section">
         <div class="container">
 
-            <!-- Table of Contents -->
+            
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>JAB JEE Advanced Result Rules</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- Table of Contents -->
             <nav class="toc-card" aria-label="Table of Contents">
                 <div class="toc-title">
                     <i class="fas fa-list-ul"></i> Quick Navigation Table of Contents
@@ -1435,6 +1446,18 @@
                     Launch IIT Predictor <i class="fas fa-arrow-right"></i>
                 </a>
             </div>
+            <section id="tie-breaking-and-ranklist" class="content-card">
+                <h3><i class="fas fa-sort-numeric-down"></i> JAB Tie-Breaking Rules &amp; What Inclusion in the Rank List Means</h3>
+                <p>If two or more candidates obtain the exact same aggregate score in JEE Advanced, JAB breaks ties in the following strict order:</p>
+                <ol style="margin-left:1.25rem; line-height:1.8;">
+                    <li><strong>Higher Positive Marks:</strong> Candidate with higher total positive marks (ignoring negative deductions) ranks higher.</li>
+                    <li><strong>Higher Mathematics Score:</strong> If still tied, higher aggregate marks in Mathematics wins.</li>
+                    <li><strong>Higher Physics Score:</strong> If still tied, higher aggregate marks in Physics wins.</li>
+                    <li><strong>Same Rank Assigned:</strong> If all three parameters are identical, both candidates are awarded the exact same rank.</li>
+                </ol>
+                <p style="margin-top:0.75rem;"><strong>Important:</strong> Securing a rank in the JEE Advanced Rank List makes you eligible to participate in JoSAA IIT choice filling, but admission depends on your rank relative to closing ranks across 23 IITs.</p>
+            </section>
+
 
             <!-- FAQ Section -->
             <section id="faqs" class="faq-section">
@@ -1493,6 +1516,33 @@
                     </div>
                 </details>
             </section>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official JAB &amp; IIT Admission Sources</h2>
+                    <p>CRL & Category Rank list rules, tie-breaking hierarchy, and Preparatory Rank List criteria are verified against official JAB result guidelines.</p>
+                    <div class="sources-grid">
+                        <a href="https://jeeadv.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JEE Advanced Portal<small>jeeadv.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Official Portal<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA JEE Main Portal<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://www.education.gov.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>Ministry of Education<small>education.gov.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational portal and is not affiliated with JAB, any IIT, NTA, JoSAA, or the Ministry of Education. Review our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a>.
+                    </p>
+                </div>
+
 
         </div>
     </main>

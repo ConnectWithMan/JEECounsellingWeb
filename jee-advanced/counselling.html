@@ -49,7 +49,7 @@
     <meta property="og:site_name" content="JEE Counselling" />
     <meta property="og:locale" content="en_IN" />
     <meta property="article:published_time" content="2026-01-01T00:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-09-17T00:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-09T11:20:00+05:30" />
     <meta property="article:section" content="JEE Advanced" />
     <meta property="article:tag" content="JEE Advanced Counselling 2027" />
     <meta property="article:tag" content="JoSAA IIT Admission" />
@@ -86,214 +86,215 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "url": "https://jeecounselling.com",
+      "name": "JEE Counselling",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/jee-advanced/counselling#webpage",
+      "url": "https://jeecounselling.com/jee-advanced/counselling",
+      "name": "JEE Advanced Counselling 2027 – JoSAA IIT Admission, Dates, Seat Matrix, Process & Cutoff",
+      "description": "Complete guide to JEE Advanced Counselling 2027: JoSAA registration for 23 IITs, counselling schedule, choice filling rules, IIT seat matrix, opening/closing ranks, AAT admissions, and document verification.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/jee-advanced/counselling#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JEE Advanced 2027",
+            "item": "https://jeecounselling.com/jee-advanced"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Counselling",
+            "item": "https://jeecounselling.com/jee-advanced/counselling"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jeecounselling.com/jee-advanced/counselling#article",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-advanced/counselling#webpage"
+      },
+      "headline": "JEE Advanced Counselling 2027 – Complete Guide to JoSAA IIT Admissions & Seat Allotment",
+      "description": "Comprehensive guide to JEE Advanced 2027 Counselling process covering 23 IITs, JoSAA registration, choice filling strategies, AAT architecture counselling, and seat allocation rules.",
+      "url": "https://jeecounselling.com/jee-advanced/counselling",
+      "datePublished": "2026-01-01T00:00:00+05:30",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jeecounselling.com/jee-advanced/counselling#webpage"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/jee-advanced.webp"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://jeecounselling.com/jee-advanced/counselling#howto-iit-counselling",
+      "name": "How to Participate in JoSAA Counselling for 23 IITs",
+      "description": "Sequential procedure for IIT seat allocation through JoSAA following JEE Advanced qualification.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-advanced/counselling#webpage"
+      },
+      "step": [
         {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
+          "@type": "HowToStep",
+          "name": "Log into JoSAA Portal",
+          "text": "Sign in to josaa.nic.in using your JEE Main application number and JEE Advanced password."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Fill Choices for 23 IITs",
+          "text": "Add academic programs (B.Tech, BS, Dual Degree) across all 23 IITs in your true order of preference. Add AAT choices if qualified."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Monitor Mock Allotments",
+          "text": "Evaluate Mock Allotment 1 and 2 to adjust your choice ranking prior to locking."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Lock Choices Securely",
+          "text": "Lock choices before the deadline. Unlocked choices lock automatically at the deadline."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "View Seat Allotment Result",
+          "text": "Check your allotment status in each JoSAA round. If allotted an IIT, download the provisional allotment letter."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Submit Willingness: Freeze, Float, or Slide",
+          "text": "Select Freeze to lock the seat, Float to upgrade to any higher IIT choice, or Slide to upgrade within the same IIT."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Pay Seat Acceptance Fee & Upload Documents",
+          "text": "Pay SAF online (₹35,000 for GEN/OBC, ₹17,500 for SC/ST/PwD) and upload class 10/12 marksheets, category, and medical certificates."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Complete Final Institute Reporting",
+          "text": "After round 5/6, report physically to the allotted IIT campus, verify original documents, and pay the remaining balance tuition fees."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/jee-advanced/counselling#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-advanced/counselling#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there any CSAB Special Round for IIT seats?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. CSAB Special Rounds are strictly for NITs, IIITs, and GFTIs. The 23 IITs do NOT participate in CSAB counselling. All IIT seats are filled exclusively during JoSAA rounds. Any IIT seat that remains vacant after the final JoSAA round remains permanently vacant for that academic year."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "url": "https://jeecounselling.com",
-          "name": "JEE Counselling",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
+          "@type": "Question",
+          "name": "Is there any Home State quota in IIT admissions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Unlike NITs which reserve 50% seats under the Home State quota, there is absolutely NO state quota in any of the 23 IITs. All IIT seats are allocated solely on an All India Quota (AI) basis using JEE Advanced Common Rank List (CRL) and category ranks."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/jee-advanced/counselling#webpage",
-          "url": "https://jeecounselling.com/jee-advanced/counselling",
-          "name": "JEE Advanced Counselling 2027 – JoSAA IIT Admission, Dates, Seat Matrix, Process & Cutoff",
-          "description": "Complete guide to JEE Advanced Counselling 2027: JoSAA registration for 23 IITs, counselling schedule, choice filling rules, IIT seat matrix, opening/closing ranks, AAT admissions, and document verification.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
-          },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/jee-advanced/counselling#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "JEE Advanced 2027",
-                "item": "https://jeecounselling.com/jee-advanced"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Counselling",
-                "item": "https://jeecounselling.com/jee-advanced/counselling"
-              }
-            ]
+          "@type": "Question",
+          "name": "What is the Female Supernumerary Quota in IITs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To ensure at least 20% female enrollment in each B.Tech program across all 23 IITs, supernumerary seats are created specifically for female candidates. Crucially, these extra seats are added on top of existing seats, meaning they do not reduce or displace seats available for male candidates."
           }
         },
         {
-          "@type": "Article",
-          "@id": "https://jeecounselling.com/jee-advanced/counselling#article",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-advanced/counselling#webpage"
-          },
-          "headline": "JEE Advanced Counselling 2027 – Complete Guide to JoSAA IIT Admissions & Seat Allotment",
-          "description": "Comprehensive guide to JEE Advanced 2027 Counselling process covering 23 IITs, JoSAA registration, choice filling strategies, AAT architecture counselling, and seat allocation rules.",
-          "url": "https://jeecounselling.com/jee-advanced/counselling",
-          "datePublished": "2026-01-01T00:00:00+05:30",
-          "dateModified": "2026-09-17T00:00:00+05:30",
-          "author": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://jeecounselling.com/jee-advanced/counselling#webpage"
-          },
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/jee-advanced.webp"
+          "@type": "Question",
+          "name": "Can I apply to IISc Bangalore through JoSAA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. IISc Bangalore (for its 4-year Bachelor of Science (Research) and B.Tech in Mathematics & Computing programs) accepts JEE Advanced scores but conducts its own independent admission portal. Candidates must apply directly on admissions.iisc.ac.in before the deadline."
           }
         },
         {
-          "@type": "HowTo",
-          "@id": "https://jeecounselling.com/jee-advanced/counselling#howto-iit-counselling",
-          "name": "How to Participate in JoSAA Counselling for 23 IITs",
-          "description": "Sequential procedure for IIT seat allocation through JoSAA following JEE Advanced qualification.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-advanced/counselling#webpage"
-          },
-          "step": [
-            {
-              "@type": "HowToStep",
-              "name": "Log into JoSAA Portal",
-              "text": "Sign in to josaa.nic.in using your JEE Main application number and JEE Advanced password."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Fill Choices for 23 IITs",
-              "text": "Add academic programs (B.Tech, BS, Dual Degree) across all 23 IITs in your true order of preference. Add AAT choices if qualified."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Monitor Mock Allotments",
-              "text": "Evaluate Mock Allotment 1 and 2 to adjust your choice ranking prior to locking."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Lock Choices Securely",
-              "text": "Lock choices before the deadline. Unlocked choices lock automatically at the deadline."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "View Seat Allotment Result",
-              "text": "Check your allotment status in each JoSAA round. If allotted an IIT, download the provisional allotment letter."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Submit Willingness: Freeze, Float, or Slide",
-              "text": "Select Freeze to lock the seat, Float to upgrade to any higher IIT choice, or Slide to upgrade within the same IIT."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Pay Seat Acceptance Fee & Upload Documents",
-              "text": "Pay SAF online (₹35,000 for GEN/OBC, ₹17,500 for SC/ST/PwD) and upload class 10/12 marksheets, category, and medical certificates."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Complete Final Institute Reporting",
-              "text": "After round 5/6, report physically to the allotted IIT campus, verify original documents, and pay the remaining balance tuition fees."
-            }
-          ]
+          "@type": "Question",
+          "name": "What is the Architecture Aptitude Test (AAT) in JEE Advanced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AAT is a specialized aptitude test conducted shortly after JEE Advanced results for candidates seeking admission to the 5-year B.Arch programs at IIT Kharagpur, IIT Roorkee, and IIT (BHU) Varanasi. Only JEE Advanced qualified candidates are eligible to take AAT."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/jee-advanced/counselling#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-advanced/counselling#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Is there any CSAB Special Round for IIT seats?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. CSAB Special Rounds are strictly for NITs, IIITs, and GFTIs. The 23 IITs do NOT participate in CSAB counselling. All IIT seats are filled exclusively during JoSAA rounds. Any IIT seat that remains vacant after the final JoSAA round remains permanently vacant for that academic year."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is there any Home State quota in IIT admissions?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. Unlike NITs which reserve 50% seats under the Home State quota, there is absolutely NO state quota in any of the 23 IITs. All IIT seats are allocated solely on an All India Quota (AI) basis using JEE Advanced Common Rank List (CRL) and category ranks."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the Female Supernumerary Quota in IITs?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "To ensure at least 20% female enrollment in each B.Tech program across all 23 IITs, supernumerary seats are created specifically for female candidates. Crucially, these extra seats are added on top of existing seats, meaning they do not reduce or displace seats available for male candidates."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I apply to IISc Bangalore through JoSAA?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. IISc Bangalore (for its 4-year Bachelor of Science (Research) and B.Tech in Mathematics & Computing programs) accepts JEE Advanced scores but conducts its own independent admission portal. Candidates must apply directly on admissions.iisc.ac.in before the deadline."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the Architecture Aptitude Test (AAT) in JEE Advanced?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "AAT is a specialized aptitude test conducted shortly after JEE Advanced results for candidates seeking admission to the 5-year B.Arch programs at IIT Kharagpur, IIT Roorkee, and IIT (BHU) Varanasi. Only JEE Advanced qualified candidates are eligible to take AAT."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I float between an IIT and an NIT?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "In JoSAA, if you are currently holding an NIT seat, you can float to an IIT choice in subsequent rounds provided your rank permits. However, once an IIT seat is allotted, you will NOT be shifted down to an NIT choice. Furthermore, you can choose 'Slide' only within the same institute."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the withdrawal deadline for IIT seats in JoSAA?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Candidates holding an IIT seat who wish to withdraw and obtain a refund of their Seat Acceptance Fee must do so before the final withdrawal deadline (strictly by the penultimate JoSAA round). No withdrawals or refunds from IIT seats are entertained after this round."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How many attempts are allowed for JEE Advanced counselling?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A candidate can attempt JEE Advanced a maximum of two times in consecutive years, starting from the year of passing Class 12 or equivalent board examinations. A candidate who has previously accepted an IIT seat and reported to campus is generally not eligible to reappear."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Can I float between an IIT and an NIT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In JoSAA, if you are currently holding an NIT seat, you can float to an IIT choice in subsequent rounds provided your rank permits. However, once an IIT seat is allotted, you will NOT be shifted down to an NIT choice. Furthermore, you can choose 'Slide' only within the same institute."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the withdrawal deadline for IIT seats in JoSAA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Candidates holding an IIT seat who wish to withdraw and obtain a refund of their Seat Acceptance Fee must do so before the final withdrawal deadline (strictly by the penultimate JoSAA round). No withdrawals or refunds from IIT seats are entertained after this round."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many attempts are allowed for JEE Advanced counselling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A candidate can attempt JEE Advanced a maximum of two times in consecutive years, starting from the year of passing Class 12 or equivalent board examinations. A candidate who has previously accepted an IIT seat and reported to campus is generally not eligible to reappear."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1396,11 +1397,21 @@
     <main class="page-body" itemscope itemtype="https://schema.org/Article">
         <meta itemprop="headline" content="JEE Advanced Counselling 2027 – Complete JoSAA IIT Admissions Guide">
         <meta itemprop="datePublished" content="2026-01-01">
-        <meta itemprop="dateModified" content="2026-09-17">
+        <meta itemprop="dateModified" content="2026-12-09">
         <div class="container">
             <div class="page-layout">
 
-                <!-- MAIN CONTENT -->
+                
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>JAB JEE Advanced Information Brochure</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- MAIN CONTENT -->
                 <div>
 
                     <!-- 1. OVERVIEW -->
@@ -1989,6 +2000,33 @@
                             </div>
                         </div>
                     </div>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official JAB &amp; IIT Admission Sources</h2>
+                    <p>IIT seat allocation, Architecture Aptitude Test (AAT), and Preparatory Course rules are verified against official JAB and JoSAA Business Rules.</p>
+                    <div class="sources-grid">
+                        <a href="https://jeeadv.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JEE Advanced Portal<small>jeeadv.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Official Portal<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA JEE Main Portal<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://www.education.gov.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>Ministry of Education<small>education.gov.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational portal and is not affiliated with JAB, any IIT, NTA, JoSAA, or the Ministry of Education. Review our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a>.
+                    </p>
+                </div>
+
 
                     <!-- 11. RELATED PAGES -->
                     <div class="related-pages-card" id="related-pages">
@@ -2044,6 +2082,22 @@
                             </a>
                         </div>
                     </div>
+                <!-- AAT, PREPARATORY COURSES & BRANCH CHANGE -->
+                <div class="info-card" id="iit-special-pathways">
+                    <div class="info-card-header">
+                        <div class="icon-wrap icon-teal"><i class="fas fa-graduation-cap"></i></div>
+                        <h2>AAT for B.Arch, IIT Preparatory Courses &amp; Branch Change Policies</h2>
+                    </div>
+                    <div class="info-card-body">
+                        <p>Beyond standard 4-year B.Tech and 5-year Dual Degree admissions via JoSAA, JEE Advanced qualifiers have two specialized IIT pathways:</p>
+                        <ul>
+                            <li><strong>Architecture Aptitude Test (AAT):</strong> Required exclusively for 5-year <strong>B.Arch programs at IIT Roorkee, IIT Kharagpur, and IIT (BHU) Varanasi</strong>. You must qualify JEE Advanced CRL/Category rank first and register separately for AAT within 2 days of JEE Advanced results.</li>
+                            <li><strong>1-Year IIT Preparatory Course (SC/ST/PwD):</strong> If reserved SC/ST/PwD seats remain unfilled after regular allocation, IITs offer a 1-year Preparatory Course to candidates in the Preparatory Rank List; passing the preparatory year guarantees direct B.Tech admission the following year.</li>
+                            <li><strong>Branch Change Policy Update:</strong> Several top IITs (including IIT Bombay, IIT Hyderabad, and IIT Jammu) have phased out first-year branch change to reduce academic stress, while others still allow it based on first-year CGPA—verify each IIT's current Senate policy before locking choices.</li>
+                        </ul>
+                    </div>
+                </div>
+
 
                     <!-- 12. FAQS -->
                     <div class="info-card" id="faqs">

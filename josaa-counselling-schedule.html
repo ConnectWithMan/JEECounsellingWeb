@@ -52,7 +52,7 @@
     <meta property="og:site_name" content="JEE Counselling" />
     <meta property="og:locale" content="en_IN" />
     <meta property="article:published_time" content="2026-01-01T00:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-08-29T12:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-09T11:20:00+05:30" />
     <meta property="article:section" content="Counselling" />
     <meta property="article:tag" content="JoSAA Schedule 2027" />
     <meta property="article:tag" content="JoSAA Counselling Dates" />
@@ -89,175 +89,176 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/josaa-counselling-schedule#webpage",
+      "url": "https://jeecounselling.com/josaa-counselling-schedule",
+      "name": "JoSAA Counselling Schedule 2027 – Round-Wise Dates, Choice Locking & Reporting Timetable | JEE Counselling",
+      "description": "Comprehensive schedule of JoSAA Counselling 2027 covering registration, mock allotments, rounds 1 to 5/6 results, online document verification, SAF deadlines, and withdrawal windows.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/josaa-counselling-schedule#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Counselling",
+            "item": "https://jeecounselling.com/josaa-counselling"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "JoSAA Counselling Schedule",
+            "item": "https://jeecounselling.com/josaa-counselling-schedule"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jeecounselling.com/josaa-counselling-schedule#article",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/josaa-counselling-schedule#webpage"
+      },
+      "headline": "JoSAA Counselling Schedule 2027 – Round-Wise Dates, Choice Locking & Reporting Timetable",
+      "description": "Exhaustive guide to JoSAA 2027 counselling dates, mock seat allocation, round schedules, online document verification, fee payment dates, and seat withdrawal rules.",
+      "url": "https://jeecounselling.com/josaa-counselling-schedule",
+      "datePublished": "2026-01-01T00:00:00+05:30",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jeecounselling.com/josaa-counselling-schedule#webpage"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/jee-main.webp"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://jeecounselling.com/josaa-counselling-schedule#howto-track-schedule",
+      "name": "How to Navigate and Follow the JoSAA 2027 Counselling Schedule",
+      "description": "Essential sequence of actions candidates must take according to the JoSAA 2027 counselling timetable.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/josaa-counselling-schedule#webpage"
+      },
+      "step": [
         {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
+          "@type": "HowToStep",
+          "name": "Register and Fill Choices on Day 1",
+          "text": "Login to josaa.nic.in right after JEE Advanced results to begin entering and ordering academic program preferences."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Review Mock Seat Allotments",
+          "text": "Check Mock Seat Allotment 1 and 2 to evaluate probable allocations and adjust choice orders before final locking."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Lock Choices Before Strict Deadline",
+          "text": "Lock your choices before the announced cutoff. Unlocked choices will automatically freeze upon deadline expiry."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Complete Online Reporting Within Round Deadlines",
+          "text": "If allotted a seat in any round, complete Document Upload, Seat Acceptance Fee (SAF) payment, and willingness selection (Freeze/Float/Slide) before the round closes."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Respond to Verification Queries Promptly",
+          "text": "Check your candidate portal daily for document verification queries and upload clarified proofs within 24 to 48 hours."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/josaa-counselling-schedule#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/josaa-counselling-schedule#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When will JoSAA Counselling 2027 registration start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JoSAA Counselling 2027 registration starts immediately following the declaration of JEE Advanced 2027 results, typically during the second week of June 2027 on josaa.nic.in."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
+          "@type": "Question",
+          "name": "How many rounds are conducted in JoSAA Counselling 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JoSAA conducts 5 to 6 seat allocation rounds for IITs, NITs, IIITs, and GFTIs. Admissions to IITs conclude in the final JoSAA round, after which vacant NIT+ seats transition to CSAB Special Rounds."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/josaa-counselling-schedule#webpage",
-          "url": "https://jeecounselling.com/josaa-counselling-schedule",
-          "name": "JoSAA Counselling Schedule 2027 – Round-Wise Dates, Choice Locking & Reporting Timetable | JEE Counselling",
-          "description": "Comprehensive schedule of JoSAA Counselling 2027 covering registration, mock allotments, rounds 1 to 5/6 results, online document verification, SAF deadlines, and withdrawal windows.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
-          },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/josaa-counselling-schedule#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Counselling",
-                "item": "https://jeecounselling.com/josaa-counselling"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "JoSAA Counselling Schedule",
-                "item": "https://jeecounselling.com/josaa-counselling-schedule"
-              }
-            ]
+          "@type": "Question",
+          "name": "What happens if I miss the online reporting deadline in a round?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you fail to pay the Seat Acceptance Fee (SAF), upload required documents, or select willingness before the deadline, your allotted seat is permanently cancelled and you forfeit eligibility for all subsequent JoSAA rounds."
           }
         },
         {
-          "@type": "Article",
-          "@id": "https://jeecounselling.com/josaa-counselling-schedule#article",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/josaa-counselling-schedule#webpage"
-          },
-          "headline": "JoSAA Counselling Schedule 2027 – Round-Wise Dates, Choice Locking & Reporting Timetable",
-          "description": "Exhaustive guide to JoSAA 2027 counselling dates, mock seat allocation, round schedules, online document verification, fee payment dates, and seat withdrawal rules.",
-          "url": "https://jeecounselling.com/josaa-counselling-schedule",
-          "datePublished": "2026-01-01T00:00:00+05:30",
-          "dateModified": "2026-08-29T12:00:00+05:30",
-          "author": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://jeecounselling.com/josaa-counselling-schedule#webpage"
-          },
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/jee-main.webp"
+          "@type": "Question",
+          "name": "When is the last date to withdraw from an allotted seat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seat withdrawal and exit options are available in every round except the final round. For IIT admissions, the penultimate round (Round 4 or Round 5) represents the absolute last chance to withdraw and claim a fee refund."
           }
         },
         {
-          "@type": "HowTo",
-          "@id": "https://jeecounselling.com/josaa-counselling-schedule#howto-track-schedule",
-          "name": "How to Navigate and Follow the JoSAA 2027 Counselling Schedule",
-          "description": "Essential sequence of actions candidates must take according to the JoSAA 2027 counselling timetable.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/josaa-counselling-schedule#webpage"
-          },
-          "step": [
-            {
-              "@type": "HowToStep",
-              "name": "Register and Fill Choices on Day 1",
-              "text": "Login to josaa.nic.in right after JEE Advanced results to begin entering and ordering academic program preferences."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Review Mock Seat Allotments",
-              "text": "Check Mock Seat Allotment 1 and 2 to evaluate probable allocations and adjust choice orders before final locking."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Lock Choices Before Strict Deadline",
-              "text": "Lock your choices before the announced cutoff. Unlocked choices will automatically freeze upon deadline expiry."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Complete Online Reporting Within Round Deadlines",
-              "text": "If allotted a seat in any round, complete Document Upload, Seat Acceptance Fee (SAF) payment, and willingness selection (Freeze/Float/Slide) before the round closes."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Respond to Verification Queries Promptly",
-              "text": "Check your candidate portal daily for document verification queries and upload clarified proofs within 24 to 48 hours."
-            }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/josaa-counselling-schedule#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/josaa-counselling-schedule#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "When will JoSAA Counselling 2027 registration start?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "JoSAA Counselling 2027 registration starts immediately following the declaration of JEE Advanced 2027 results, typically during the second week of June 2027 on josaa.nic.in."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How many rounds are conducted in JoSAA Counselling 2027?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "JoSAA conducts 5 to 6 seat allocation rounds for IITs, NITs, IIITs, and GFTIs. Admissions to IITs conclude in the final JoSAA round, after which vacant NIT+ seats transition to CSAB Special Rounds."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What happens if I miss the online reporting deadline in a round?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "If you fail to pay the Seat Acceptance Fee (SAF), upload required documents, or select willingness before the deadline, your allotted seat is permanently cancelled and you forfeit eligibility for all subsequent JoSAA rounds."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "When is the last date to withdraw from an allotted seat?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Seat withdrawal and exit options are available in every round except the final round. For IIT admissions, the penultimate round (Round 4 or Round 5) represents the absolute last chance to withdraw and claim a fee refund."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is choice filling reopened between individual JoSAA rounds?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. Choice filling and locking happens only once before Round 1. Candidates cannot add, remove, or modify choice sequences in subsequent JoSAA rounds."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Is choice filling reopened between individual JoSAA rounds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Choice filling and locking happens only once before Round 1. Candidates cannot add, remove, or modify choice sequences in subsequent JoSAA rounds."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1397,11 +1398,21 @@
     <main class="page-body" itemscope itemtype="https://schema.org/Article">
         <meta itemprop="headline" content="JoSAA Counselling Schedule 2027 – Complete Timetable & Dates">
         <meta itemprop="datePublished" content="2026-01-01">
-        <meta itemprop="dateModified" content="2026-08-29">
+        <meta itemprop="dateModified" content="2026-12-09">
         <div class="container">
             <div class="page-layout">
 
-                <!-- MAIN CONTENT -->
+                
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>JoSAA Official Schedule</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- MAIN CONTENT -->
                 <div>
 
                     <!-- 1. OVERVIEW & CALENDAR HIGHLIGHTS -->
@@ -1858,6 +1869,33 @@
                             <i class="fas fa-university"></i>
                         </div>
                     </div>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official JoSAA & CSAB Schedule Portals</h2>
+                    <p>Always cross-check exact hour-by-hour reporting deadlines, fee payment cutoffs, and document query windows on the official JoSAA portal.</p>
+                    <div class="sources-grid">
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Official Portal<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://csab.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>CSAB Official Portal<small>csab.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeeadv.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JEE Advanced Portal<small>jeeadv.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA JEE Main Portal<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational resource and is not affiliated with NTA, JAB, JoSAA, CSAB, or the Ministry of Education. Read our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a> before final form or choice locking.
+                    </p>
+                </div>
+
 
                     <!-- 6. RELATED COUNSELLING PAGES -->
                     <div class="related-pages-card">
@@ -1904,6 +1942,34 @@
                             </a>
                         </div>
                     </div>
+                <!-- 48-HOUR ROUND ACTION CHECKLIST -->
+                <div class="info-card" id="round-action-checklist">
+                    <div class="info-card-header">
+                        <div class="icon-wrap icon-orange"><i class="fas fa-tasks"></i></div>
+                        <h2>48-Hour Action Checklist After Every JoSAA Seat Allotment</h2>
+                    </div>
+                    <div class="info-card-body">
+                        <p>Every JoSAA round gives candidates a tight <strong>2 to 3 day window</strong> to complete online reporting. Missing any single sub-step cancels your allotted seat automatically and removes you from further JoSAA rounds.</p>
+                        <div class="table-scroll">
+                            <table class="styled-table">
+                                <thead>
+                                    <tr>
+                                        <th>Step</th>
+                                        <th>Action Required on josaa.nic.in</th>
+                                        <th>Consequence if Missed</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td><strong>1. Submit Willingness</strong></td><td>Choose <strong>Freeze</strong>, <strong>Float</strong>, or <strong>Slide</strong> (only required on first allotment or to change willingness)</td><td>Seat is cancelled; exit from JoSAA</td></tr>
+                                    <tr><td><strong>2. Upload Documents</strong></td><td>Upload Class 10, Class 12 marksheet, Category/PwD certificate, and Medical Certificate (Annexure 7)</td><td>Verification cannot begin; seat cancelled</td></tr>
+                                    <tr><td><strong>3. Pay Seat Acceptance Fee</strong></td><td>Pay SAF online via UPI/NetBanking/Card (Rs. 30,000 Gen/OBC/EWS; Rs. 15,000 SC/ST/PwD)</td><td>Allotted seat forfeited immediately</td></tr>
+                                    <tr><td><strong>4. Respond to Queries</strong></td><td>Check portal every 6 hours for Verification Officer queries and re-upload corrected PDFs before the query deadline</td><td>Provisional allotment rejected on document discrepancy</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
 
                     <!-- 7. FAQS -->
                     <div class="info-card" id="faqs">

@@ -49,7 +49,7 @@
     <meta property="og:site_name" content="JEE Counselling" />
     <meta property="og:locale" content="en_IN" />
     <meta property="article:published_time" content="2026-01-01T00:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-07-20T00:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-09T11:20:00+05:30" />
     <meta property="article:section" content="Counselling" />
     <meta property="article:tag" content="JoSAA Counselling 2027" />
     <meta property="article:tag" content="IIT NIT Admissions" />
@@ -85,170 +85,171 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/josaa-counselling#webpage",
+      "url": "https://jeecounselling.com/josaa-counselling",
+      "name": "JoSAA Counselling 2027 – Dates, Registration, Choice Filling & Cutoff | JEE Counselling",
+      "description": "Complete guide to JoSAA Counselling 2027 covering registration, choice filling, round schedule, eligibility, document verification, seat acceptance fee and cutoff ranks for 121+ institutes.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/josaa-counselling#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JoSAA Counselling",
+            "item": "https://jeecounselling.com/josaa-counselling"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jeecounselling.com/josaa-counselling#article",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/josaa-counselling#webpage"
+      },
+      "headline": "JoSAA Counselling 2027 – Complete Guide: Process, Choice Filling, Eligibility & Cutoff",
+      "description": "Comprehensive guide to JoSAA 2027 Joint Seat Allocation for IITs, NITs, IIITs and GFTIs.",
+      "url": "https://jeecounselling.com/josaa-counselling",
+      "datePublished": "2026-01-01T00:00:00+05:30",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jeecounselling.com/josaa-counselling#webpage"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://jeecounselling.com/josaa-counselling#howto-registration",
+      "name": "How to Register and Fill Choices for JoSAA Counselling 2027",
+      "description": "Step-by-step candidate guide to complete JoSAA 2027 registration and choice locking.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/josaa-counselling#webpage"
+      },
+      "step": [
         {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
+          "@type": "HowToStep",
+          "name": "Login to JoSAA Official Portal",
+          "text": "Visit josaa.nic.in and login using your JEE Main 2027 Application Number and Password."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Verify Candidate Profile Details",
+          "text": "Review personal details, category, state of eligibility, and gender. Confirm contact credentials."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Choice Filling & Ordering",
+          "text": "Select preferred institute and branch combinations across 121+ IITs, NITs, IIITs, and GFTIs in descending order of priority."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Review Mock Seat Allotment Results",
+          "text": "Analyze Mock Allotment 1 and Mock Allotment 2 results to refine choice preferences before the final cutoff."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Lock Choices",
+          "text": "Lock choices before the deadline. Unlocked choices will be automatically locked after the closing time."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Seat Acceptance & Online Reporting",
+          "text": "Upon allotment, select Freeze, Float, or Slide, pay the Seat Acceptance Fee (SAF), and upload required documents."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/josaa-counselling#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/josaa-counselling#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is JoSAA Counselling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JoSAA (Joint Seat Allocation Authority) is the central authority established by the Ministry of Education to manage and regulate joint seat allocation for admissions to 121+ premier engineering institutions, including 23 IITs, 32 NITs, 26 IIITs, and 40 GFTIs."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
+          "@type": "Question",
+          "name": "Is there any registration fee for JoSAA Counselling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, registration and choice filling in JoSAA counselling is completely FREE of cost for all candidates. You only pay a Seat Acceptance Fee (SAF) after a seat is allocated to you."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/josaa-counselling#webpage",
-          "url": "https://jeecounselling.com/josaa-counselling",
-          "name": "JoSAA Counselling 2027 – Dates, Registration, Choice Filling & Cutoff | JEE Counselling",
-          "description": "Complete guide to JoSAA Counselling 2027 covering registration, choice filling, round schedule, eligibility, document verification, seat acceptance fee and cutoff ranks for 121+ institutes.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
-          },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/josaa-counselling#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "JoSAA Counselling",
-                "item": "https://jeecounselling.com/josaa-counselling"
-              }
-            ]
+          "@type": "Question",
+          "name": "What is the difference between Freeze, Float, and Slide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FREEZE means you accept the allocated seat and do not want to participate in further rounds. FLOAT means you accept the seat but wish to be considered for a higher preferred choice in ANY institute in subsequent rounds. SLIDE means you accept the seat and wish to be considered for a higher preferred program within the SAME allocated institute."
           }
         },
         {
-          "@type": "Article",
-          "@id": "https://jeecounselling.com/josaa-counselling#article",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/josaa-counselling#webpage"
-          },
-          "headline": "JoSAA Counselling 2027 – Complete Guide: Process, Choice Filling, Eligibility & Cutoff",
-          "description": "Comprehensive guide to JoSAA 2027 Joint Seat Allocation for IITs, NITs, IIITs and GFTIs.",
-          "url": "https://jeecounselling.com/josaa-counselling",
-          "datePublished": "2026-01-01T00:00:00+05:30",
-          "dateModified": "2026-07-20T12:00:00+05:30",
-          "author": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://jeecounselling.com/josaa-counselling#webpage"
+          "@type": "Question",
+          "name": "What is the Seat Acceptance Fee (SAF) in JoSAA 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Seat Acceptance Fee (SAF) is ₹35,000 for GEN, GEN-EWS, and OBC-NCL candidates, and ₹17,500 for SC, ST, and PwD candidates. This fee is adjusted against your college tuition fee upon admission."
           }
         },
         {
-          "@type": "HowTo",
-          "@id": "https://jeecounselling.com/josaa-counselling#howto-registration",
-          "name": "How to Register and Fill Choices for JoSAA Counselling 2027",
-          "description": "Step-by-step candidate guide to complete JoSAA 2027 registration and choice locking.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/josaa-counselling#webpage"
-          },
-          "step": [
-            {
-              "@type": "HowToStep",
-              "name": "Login to JoSAA Official Portal",
-              "text": "Visit josaa.nic.in and login using your JEE Main 2027 Application Number and Password."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Verify Candidate Profile Details",
-              "text": "Review personal details, category, state of eligibility, and gender. Confirm contact credentials."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Choice Filling & Ordering",
-              "text": "Select preferred institute and branch combinations across 121+ IITs, NITs, IIITs, and GFTIs in descending order of priority."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Review Mock Seat Allotment Results",
-              "text": "Analyze Mock Allotment 1 and Mock Allotment 2 results to refine choice preferences before the final cutoff."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Lock Choices",
-              "text": "Lock choices before the deadline. Unlocked choices will be automatically locked after the closing time."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Seat Acceptance & Online Reporting",
-              "text": "Upon allotment, select Freeze, Float, or Slide, pay the Seat Acceptance Fee (SAF), and upload required documents."
-            }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/josaa-counselling#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/josaa-counselling#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is JoSAA Counselling?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "JoSAA (Joint Seat Allocation Authority) is the central authority established by the Ministry of Education to manage and regulate joint seat allocation for admissions to 121+ premier engineering institutions, including 23 IITs, 32 NITs, 26 IIITs, and 40 GFTIs."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is there any registration fee for JoSAA Counselling?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No, registration and choice filling in JoSAA counselling is completely FREE of cost for all candidates. You only pay a Seat Acceptance Fee (SAF) after a seat is allocated to you."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the difference between Freeze, Float, and Slide?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "FREEZE means you accept the allocated seat and do not want to participate in further rounds. FLOAT means you accept the seat but wish to be considered for a higher preferred choice in ANY institute in subsequent rounds. SLIDE means you accept the seat and wish to be considered for a higher preferred program within the SAME allocated institute."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the Seat Acceptance Fee (SAF) in JoSAA 2027?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The Seat Acceptance Fee (SAF) is ₹35,000 for GEN, GEN-EWS, and OBC-NCL candidates, and ₹17,500 for SC, ST, and PwD candidates. This fee is adjusted against your college tuition fee upon admission."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I participate in CSAB after JoSAA?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. CSAB conducts Special Spot Rounds for vacant seats in NITs, IIITs, and GFTIs after the conclusion of JoSAA counselling. Even candidates who did not get a seat in JoSAA, or withdrew, can participate in CSAB."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Can I participate in CSAB after JoSAA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. CSAB conducts Special Spot Rounds for vacant seats in NITs, IIITs, and GFTIs after the conclusion of JoSAA counselling. Even candidates who did not get a seat in JoSAA, or withdrew, can participate in CSAB."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1404,11 +1405,21 @@
     <main class="page-body" itemscope itemtype="https://schema.org/Article">
         <meta itemprop="headline" content="JoSAA Counselling 2027 – Complete Process Guide">
         <meta itemprop="datePublished" content="2026-01-01">
-        <meta itemprop="dateModified" content="2026-07-20">
+        <meta itemprop="dateModified" content="2026-12-09">
         <div class="container">
             <div class="page-layout">
 
-                <!-- MAIN CONTENT -->
+                
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>JoSAA Business Rules</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- MAIN CONTENT -->
                 <div>
 
                     <!-- 1. OVERVIEW -->
@@ -1842,6 +1853,23 @@
                             <i class="fas fa-university"></i>
                         </div>
                     </div>
+                <!-- JOSAA CHOICE FILLING GOLDEN RULES & MISTAKES -->
+                <div class="info-card" id="choice-filling-rules">
+                    <div class="info-card-header">
+                        <div class="icon-wrap icon-teal"><i class="fas fa-list-ol"></i></div>
+                        <h2>JoSAA Choice Filling Golden Rules &amp; Common Mistakes to Avoid</h2>
+                    </div>
+                    <div class="info-card-body">
+                        <p>JoSAA's seat allocation algorithm runs strictly in order of your preference list—from Choice #1 downward—not by previous year closing ranks. Placing a "safe" choice above a "dream" choice permanently blocks you from the dream choice even if your rank qualifies.</p>
+                        <ul>
+                            <li><strong>Rule 1 — Order Strictly by True Preference:</strong> Put your highest-priority IIT/NIT/branch combinations at the top, regardless of whether your rank is slightly below last year's closing rank. There is zero penalty for listing aspirational choices at #1–#20.</li>
+                            <li><strong>Rule 2 — Use Mock Seat Allocation Rounds 1 &amp; 2 Wisely:</strong> Mock allocations simulate real-time competition based on choices filled by all candidates up to that cutoff time. Use Mock Round 1 to spot missing choices and Mock Round 2 to finalize your realistic backup order before auto-locking.</li>
+                            <li><strong>Rule 3 — Never Leave Only 5–10 Choices:</strong> Candidates who fill too few choices risk going unallotted across all 5 rounds if cutoffs tighten by even 200 ranks. Always include 40–100+ well-ordered options covering safety NITs/IIITs/GFTIs.</li>
+                            <li><strong>Rule 4 — Watch the IIT Withdrawal Deadline:</strong> Under JoSAA Business Rules, if you accept an IIT seat and do <strong>not</strong> withdraw by the penultimate round deadline, you become <strong>permanently ineligible for JEE Advanced next year</strong> (even if you don't join the IIT).</li>
+                        </ul>
+                    </div>
+                </div>
+
 
                     <!-- 10. FAQS -->
                     <div class="info-card" id="faqs">
@@ -1915,6 +1943,33 @@
                             </div>
                         </div>
                     </div>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official JoSAA & CSAB Counselling Portals</h2>
+                    <p>All JoSAA 2027 rules, willingness options (Freeze/Float/Slide), and fee norms are verified against official JoSAA Business Rules.</p>
+                    <div class="sources-grid">
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Official Portal<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://csab.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>CSAB Official Portal<small>csab.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeeadv.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JEE Advanced Portal<small>jeeadv.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA JEE Main Portal<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational resource and is not affiliated with NTA, JAB, JoSAA, CSAB, or the Ministry of Education. Read our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a> before final form or choice locking.
+                    </p>
+                </div>
+
 
                     <!-- RELATED PAGES SECTION -->
                     <div class="related-pages-card">

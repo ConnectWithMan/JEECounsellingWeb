@@ -49,7 +49,7 @@
     <meta property="og:site_name" content="JEE Counselling" />
     <meta property="og:locale" content="en_IN" />
     <meta property="article:published_time" content="2026-01-01T00:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-07-17T00:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-09T11:20:00+05:30" />
     <meta property="article:section" content="JEE Advanced" />
     <meta property="article:tag" content="JEE Advanced 2027" />
     <meta property="article:tag" content="IIT JEE" />
@@ -85,174 +85,175 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "url": "https://jeecounselling.com",
+      "name": "JEE Counselling",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/jee-advanced#webpage",
+      "url": "https://jeecounselling.com/jee-advanced",
+      "name": "JEE Advanced 2027 – Dates, Eligibility, Syllabus, Pattern & Counselling | JEE Counselling",
+      "description": "Complete guide to JEE Advanced 2027: exam dates, eligibility criteria, syllabus, exam pattern, marking scheme, registration process, admit card, result, counselling, and preparation tips.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/jee-advanced#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JEE Advanced 2027",
+            "item": "https://jeecounselling.com/jee-advanced"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jeecounselling.com/jee-advanced#article",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-advanced#webpage"
+      },
+      "headline": "JEE Advanced 2027 – Complete Exam Guide: Dates, Eligibility, Syllabus & Counselling",
+      "description": "Complete guide to JEE Advanced 2027 covering exam dates, eligibility criteria, syllabus, exam pattern, marking scheme, registration process, admit card, result, counselling and preparation tips.",
+      "url": "https://jeecounselling.com/jee-advanced",
+      "datePublished": "2026-01-01T00:00:00+05:30",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jeecounselling.com/jee-advanced#webpage"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/jee-advanced.webp"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://jeecounselling.com/jee-advanced#howto-registration",
+      "name": "How to Register and Apply for JEE Advanced 2027",
+      "description": "Step-by-step registration and application guide for JEE Advanced candidates.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-advanced#webpage"
+      },
+      "step": [
         {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
+          "@type": "HowToStep",
+          "name": "Visit the Official JEE Advanced Portal",
+          "text": "Go to jeeadv.ac.in where online registration opens for JEE Main qualifiers."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Log In with JEE Main Credentials",
+          "text": "Enter your JEE Main 2027 roll number and password to retrieve profile information."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Fill Additional Information",
+          "text": "Provide choices for exam cities (up to 8 options), language medium of exam, and scribe details if applicable."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Upload Required Certificates",
+          "text": "Upload PDF scans of birth certificate (or Class X certificate), Class XII mark sheet, and category/PwD certificates."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Pay Registration Fee",
+          "text": "Pay online via credit/debit card, net banking, or UPI. Reservation and female discounts apply."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Download and Save Confirmation Page",
+          "text": "Keep a printed copy of the final registration confirmation sheet for counselling references."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/jee-advanced#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-advanced#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is JoSAA counselling schedule out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the JoSAA counselling schedule is typically released in late May or early June by the Joint Seat Allocation Authority, beginning registration and choice-filling shortly after the declaration of JEE Advanced results."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "url": "https://jeecounselling.com",
-          "name": "JEE Counselling",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
+          "@type": "Question",
+          "name": "Is it possible for a candidate to take the Architecture Aptitude Test (AAT) without also taking the JEE Advanced exam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, AAT registration and participation are restricted exclusively to candidates who have qualified in the JEE Advanced exam."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/jee-advanced#webpage",
-          "url": "https://jeecounselling.com/jee-advanced",
-          "name": "JEE Advanced 2027 – Dates, Eligibility, Syllabus, Pattern & Counselling | JEE Counselling",
-          "description": "Complete guide to JEE Advanced 2027: exam dates, eligibility criteria, syllabus, exam pattern, marking scheme, registration process, admit card, result, counselling, and preparation tips.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
-          },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/jee-advanced#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "JEE Advanced 2027",
-                "item": "https://jeecounselling.com/jee-advanced"
-              }
-            ]
+          "@type": "Question",
+          "name": "What are the login credentials required for filling out the JEE Advanced application form?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Candidates need to log in using their JEE Main roll number and password to access the JEE Advanced registration portal."
           }
         },
         {
-          "@type": "Article",
-          "@id": "https://jeecounselling.com/jee-advanced#article",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-advanced#webpage"
-          },
-          "headline": "JEE Advanced 2027 – Complete Exam Guide: Dates, Eligibility, Syllabus & Counselling",
-          "description": "Complete guide to JEE Advanced 2027 covering exam dates, eligibility criteria, syllabus, exam pattern, marking scheme, registration process, admit card, result, counselling and preparation tips.",
-          "url": "https://jeecounselling.com/jee-advanced",
-          "datePublished": "2026-01-01T00:00:00+05:30",
-          "dateModified": "2026-07-17T17:30:00+05:30",
-          "author": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://jeecounselling.com/jee-advanced#webpage"
-          },
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/jee-advanced.webp"
+          "@type": "Question",
+          "name": "Is it required to attempt both JEE Advanced Papers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, it is mandatory to appear for both Paper 1 and Paper 2 of JEE Advanced. A candidate who misses either of the papers will be marked absent and disqualified."
           }
         },
         {
-          "@type": "HowTo",
-          "@id": "https://jeecounselling.com/jee-advanced#howto-registration",
-          "name": "How to Register and Apply for JEE Advanced 2027",
-          "description": "Step-by-step registration and application guide for JEE Advanced candidates.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-advanced#webpage"
-          },
-          "step": [
-            {
-              "@type": "HowToStep",
-              "name": "Visit the Official JEE Advanced Portal",
-              "text": "Go to jeeadv.ac.in where online registration opens for JEE Main qualifiers."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Log In with JEE Main Credentials",
-              "text": "Enter your JEE Main 2027 roll number and password to retrieve profile information."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Fill Additional Information",
-              "text": "Provide choices for exam cities (up to 8 options), language medium of exam, and scribe details if applicable."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Upload Required Certificates",
-              "text": "Upload PDF scans of birth certificate (or Class X certificate), Class XII mark sheet, and category/PwD certificates."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Pay Registration Fee",
-              "text": "Pay online via credit/debit card, net banking, or UPI. Reservation and female discounts apply."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Download and Save Confirmation Page",
-              "text": "Keep a printed copy of the final registration confirmation sheet for counselling references."
-            }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/jee-advanced#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-advanced#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Is JoSAA counselling schedule out?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, the JoSAA counselling schedule is typically released in late May or early June by the Joint Seat Allocation Authority, beginning registration and choice-filling shortly after the declaration of JEE Advanced results."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is it possible for a candidate to take the Architecture Aptitude Test (AAT) without also taking the JEE Advanced exam?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No, AAT registration and participation are restricted exclusively to candidates who have qualified in the JEE Advanced exam."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What are the login credentials required for filling out the JEE Advanced application form?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Candidates need to log in using their JEE Main roll number and password to access the JEE Advanced registration portal."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is it required to attempt both JEE Advanced Papers?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, it is mandatory to appear for both Paper 1 and Paper 2 of JEE Advanced. A candidate who misses either of the papers will be marked absent and disqualified."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Will there be any reduction in the JEE Advanced syllabus?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Any updates regarding modifications, additions, or removal of topics from the syllabus will be published in the official JEE Advanced Information Brochure."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Will there be any reduction in the JEE Advanced syllabus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any updates regarding modifications, additions, or removal of topics from the syllabus will be published in the official JEE Advanced Information Brochure."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1749,11 +1750,21 @@
     <main class="page-body" itemscope itemtype="https://schema.org/Article">
         <meta itemprop="headline" content="JEE Advanced 2027 – Complete Exam Guide">
         <meta itemprop="datePublished" content="2026-01-01">
-        <meta itemprop="dateModified" content="2026-07-17">
+        <meta itemprop="dateModified" content="2026-12-09">
         <div class="container">
             <div class="page-layout">
 
-                <!-- MAIN CONTENT -->
+                
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>JAB Official Guidelines</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- MAIN CONTENT -->
                 <div>
 
                     <!-- 1. OVERVIEW -->
@@ -2452,6 +2463,33 @@
                                 and college-wise cutoff analysis.</p>
                         </div>
                     </div>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official JAB & IIT Admission Portals</h2>
+                    <p>JEE Advanced 2027 eligibility, marking schemes, and IIT rank benchmarks are compiled from official Joint Admission Board (JAB) and JoSAA information brochures.</p>
+                    <div class="sources-grid">
+                        <a href="https://jeeadv.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JEE Advanced Portal<small>jeeadv.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Official Portal<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA JEE Main Portal<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://www.education.gov.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>Ministry of Education<small>education.gov.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational resource and is not affiliated with NTA, JAB, JoSAA, CSAB, or the Ministry of Education. Read our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a> before final form or choice locking.
+                    </p>
+                </div>
+
 
 
 
@@ -2506,6 +2544,37 @@
                             </a>
                         </div>
                     </div>
+                <!-- JEE ADVANCED 2027 PAPER STRATEGY & IIT RANK BRACKETS -->
+                <div class="info-card" id="iit-rank-strategy">
+                    <div class="info-card-header">
+                        <div class="icon-wrap icon-purple"><i class="fas fa-chess"></i></div>
+                        <h2>JEE Advanced 2027 Paper Attempting Strategy &amp; IIT Rank Brackets</h2>
+                    </div>
+                    <div class="info-card-body">
+                        <p>Unlike JEE Main, <strong>JEE Advanced</strong> tests multi-concept depth under variable marking schemes and requires clearing <strong>both subject-wise minimum marks and the aggregate cutoff</strong>. Even a high total score is disqualified from the Common Rank List (CRL) if any single subject (Physics, Chemistry, or Mathematics) falls below the JAB minimum threshold.</p>
+                        <div class="table-scroll">
+                            <table class="styled-table">
+                                <thead>
+                                    <tr>
+                                        <th>CRL Rank Bracket</th>
+                                        <th>Typical Score % (Out of 360)</th>
+                                        <th>Realistic IIT &amp; Branch Possibilities (General)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td><strong>Top 500</strong></td><td>65% – 75%+</td><td>CSE at IIT Bombay, IIT Delhi, IIT Madras, IIT Kanpur, IIT Kharagpur</td></tr>
+                                    <tr><td><strong>501 – 2,500</strong></td><td>52% – 64%</td><td>CSE at IIT Roorkee/Guwahati/Hyderabad; Electrical/MnC at Top 7 IITs</td></tr>
+                                    <tr><td><strong>2,501 – 6,000</strong></td><td>40% – 51%</td><td>Mechanical, Aerospace, Chemical at Old IITs; CSE/ECE at 2nd-Gen IITs (Indore, BHU, Gandhinagar)</td></tr>
+                                    <tr><td><strong>6,001 – 15,000</strong></td><td>28% – 39%</td><td>Civil, Metallurgy, BS programs at Old IITs; Core &amp; Dual-Degree branches at 3rd-Gen IITs</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="highlight-box note" style="margin-top:1rem;"><i class="fas fa-lightbulb"></i>
+                            <p><strong>Partial Marking Discipline:</strong> In Multiple-Correct (+4 / -2) questions, marking 3 out of 3 correct options without guessing a doubtful 4th option earns +3 safely, whereas one wrong option flips the entire question to -2 (a 5-mark swing). Prioritize zero-negative-marking Numerical questions when uncertain.</p>
+                        </div>
+                    </div>
+                </div>
+
 
                     <!-- 11. FAQs -->
                     <div class="info-card" id="faqs">

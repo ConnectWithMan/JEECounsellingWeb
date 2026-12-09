@@ -49,7 +49,7 @@
     <meta property="og:site_name" content="JEE Counselling" />
     <meta property="og:locale" content="en_IN" />
     <meta property="article:published_time" content="2026-01-01T00:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-12-07T00:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-09T11:20:00+05:30" />
     <meta property="article:section" content="JEE Main" />
     <meta property="article:tag" content="JEE Main Session 2" />
     <meta property="article:tag" content="JEE Main 2027" />
@@ -85,196 +85,197 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "url": "https://jeecounselling.com",
+      "name": "JEE Counselling",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/jee-main/session-2#webpage",
+      "url": "https://jeecounselling.com/jee-main/session-2",
+      "name": "JEE Main Session 2 (April 2027): Dates, Registration, Admit Card, Pattern & Score Calculation",
+      "description": "Complete guide to NTA JEE Main Session 2 exam: dates, registration for new and existing candidates, syllabus, admit card, best-of-two normalization, and final AIR calculation.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/jee-main/session-2#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JEE Main",
+            "item": "https://jeecounselling.com/jee-main"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Session 2",
+            "item": "https://jeecounselling.com/jee-main/session-2"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jeecounselling.com/jee-main/session-2#article",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-main/session-2#webpage"
+      },
+      "headline": "JEE Main Session 2 (April 2027) Complete Guide: Schedule, Application, Cutoffs & Normalization",
+      "description": "Comprehensive guide to JEE Main Session 2 (April) conducted by NTA. Find information on registration criteria, timeline, marking scheme, admit card, and best-of-two scoring formula.",
+      "url": "https://jeecounselling.com/jee-main/session-2",
+      "datePublished": "2026-01-01T00:00:00+05:30",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jeecounselling.com/jee-main/session-2#webpage"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/jee-main.webp"
+      }
+    },
+    {
+      "@type": "Event",
+      "@id": "https://jeecounselling.com/jee-main/session-2#event-session2",
+      "name": "JEE Main 2027 Session 2 (April Session) Exam",
+      "startDate": "2027-04-02T09:00:00+05:30",
+      "endDate": "2027-04-07T18:00:00+05:30",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "NTA Exam Centres Across India & International Cities",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "IN"
+        }
+      },
+      "organizer": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "description": "April Session (Session 2) of Joint Entrance Examination (Main) 2027 conducted by NTA in Computer-Based Test mode."
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://jeecounselling.com/jee-main/session-2#howto-session2",
+      "name": "How to Apply for JEE Main Session 2",
+      "description": "Step-by-step application procedure for both already registered Session 1 candidates and new fresh candidates.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-main/session-2#webpage"
+      },
+      "step": [
         {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
+          "@type": "HowToStep",
+          "name": "Log in or Register on NTA Portal",
+          "text": "Visit jeemain.nta.nic.in. If you appeared in Session 1, log in using your existing Application Number and Password. If applying freshly, complete new registration."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Select Session 2 & Paper Details",
+          "text": "Select Session 2 (April), choose paper (Paper 1 B.E./B.Tech, Paper 2A B.Arch, or Paper 2B B.Planning), exam medium, and 4 preferred test cities."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Verify Details & Upload Documents",
+          "text": "Review your academic and category details. New candidates must upload scanned photograph and signature per NTA specifications."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Pay Session 2 Application Fee",
+          "text": "Pay the application fee online using Net Banking, UPI, Credit Card, or Debit Card."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Download Session 2 Confirmation Page",
+          "text": "Save and print the Session 2 Confirmation Page for future reference during admit card download and JoSAA counselling."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/jee-main/session-2#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-main/session-2#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When will JEE Main Session 2 (April 2027) be conducted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NTA conducts JEE Main Session 2 between April 2 and April 7, 2027 in two daily shifts (Morning: 9:00 AM – 12:00 PM and Afternoon: 3:00 PM – 6:00 PM)."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "url": "https://jeecounselling.com",
-          "name": "JEE Counselling",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
+          "@type": "Question",
+          "name": "Do I need to register again if I already applied for Session 1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No new registration is required. You can simply log in using your existing Session 1 Application Number and Password, select Paper and Exam City preferences, and pay the Session 2 exam fee."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/jee-main/session-2#webpage",
-          "url": "https://jeecounselling.com/jee-main/session-2",
-          "name": "JEE Main Session 2 (April 2027): Dates, Registration, Admit Card, Pattern & Score Calculation",
-          "description": "Complete guide to NTA JEE Main Session 2 exam: dates, registration for new and existing candidates, syllabus, admit card, best-of-two normalization, and final AIR calculation.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
-          },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/jee-main/session-2#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "JEE Main",
-                "item": "https://jeecounselling.com/jee-main"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Session 2",
-                "item": "https://jeecounselling.com/jee-main/session-2"
-              }
-            ]
+          "@type": "Question",
+          "name": "How is the final All India Rank (AIR) calculated after Session 2?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For candidates who appear in both Session 1 and Session 2, the higher (best) of the two NTA percentile scores is considered for compiling the final All India Rank (AIR) merit list."
           }
         },
         {
-          "@type": "Article",
-          "@id": "https://jeecounselling.com/jee-main/session-2#article",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-main/session-2#webpage"
-          },
-          "headline": "JEE Main Session 2 (April 2027) Complete Guide: Schedule, Application, Cutoffs & Normalization",
-          "description": "Comprehensive guide to JEE Main Session 2 (April) conducted by NTA. Find information on registration criteria, timeline, marking scheme, admit card, and best-of-two scoring formula.",
-          "url": "https://jeecounselling.com/jee-main/session-2",
-          "datePublished": "2026-01-01T00:00:00+05:30",
-          "dateModified": "2026-12-07T00:00:00+05:30",
-          "author": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://jeecounselling.com/jee-main/session-2#webpage"
-          },
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/jee-main.webp"
+          "@type": "Question",
+          "name": "Can a fresh candidate apply only for Session 2?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, candidates who did not apply or appear for Session 1 in January can apply freshly as new candidates when the Session 2 registration window opens in February."
           }
         },
         {
-          "@type": "Event",
-          "@id": "https://jeecounselling.com/jee-main/session-2#event-session2",
-          "name": "JEE Main 2027 Session 2 (April Session) Exam",
-          "startDate": "2027-04-02T09:00:00+05:30",
-          "endDate": "2027-04-07T18:00:00+05:30",
-          "eventStatus": "https://schema.org/EventScheduled",
-          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-          "location": {
-            "@type": "Place",
-            "name": "NTA Exam Centres Across India & International Cities",
-            "address": {
-              "@type": "PostalAddress",
-              "addressCountry": "IN"
-            }
-          },
-          "organizer": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "description": "April Session (Session 2) of Joint Entrance Examination (Main) 2027 conducted by NTA in Computer-Based Test mode."
-        },
-        {
-          "@type": "HowTo",
-          "@id": "https://jeecounselling.com/jee-main/session-2#howto-session2",
-          "name": "How to Apply for JEE Main Session 2",
-          "description": "Step-by-step application procedure for both already registered Session 1 candidates and new fresh candidates.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-main/session-2#webpage"
-          },
-          "step": [
-            {
-              "@type": "HowToStep",
-              "name": "Log in or Register on NTA Portal",
-              "text": "Visit jeemain.nta.nic.in. If you appeared in Session 1, log in using your existing Application Number and Password. If applying freshly, complete new registration."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Select Session 2 & Paper Details",
-              "text": "Select Session 2 (April), choose paper (Paper 1 B.E./B.Tech, Paper 2A B.Arch, or Paper 2B B.Planning), exam medium, and 4 preferred test cities."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Verify Details & Upload Documents",
-              "text": "Review your academic and category details. New candidates must upload scanned photograph and signature per NTA specifications."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Pay Session 2 Application Fee",
-              "text": "Pay the application fee online using Net Banking, UPI, Credit Card, or Debit Card."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Download Session 2 Confirmation Page",
-              "text": "Save and print the Session 2 Confirmation Page for future reference during admit card download and JoSAA counselling."
-            }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/jee-main/session-2#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-main/session-2#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "When will JEE Main Session 2 (April 2027) be conducted?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "NTA conducts JEE Main Session 2 between April 2 and April 7, 2027 in two daily shifts (Morning: 9:00 AM – 12:00 PM and Afternoon: 3:00 PM – 6:00 PM)."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do I need to register again if I already applied for Session 1?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No new registration is required. You can simply log in using your existing Session 1 Application Number and Password, select Paper and Exam City preferences, and pay the Session 2 exam fee."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How is the final All India Rank (AIR) calculated after Session 2?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "For candidates who appear in both Session 1 and Session 2, the higher (best) of the two NTA percentile scores is considered for compiling the final All India Rank (AIR) merit list."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can a fresh candidate apply only for Session 2?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, candidates who did not apply or appear for Session 1 in January can apply freshly as new candidates when the Session 2 registration window opens in February."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "When will the JEE Main Session 2 result and AIR list be declared?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The JEE Main Session 2 result, along with the combined All India Rank (AIR), category-wise ranks, and cutoff for JEE Advanced 2027, is released by late April 2027."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "When will the JEE Main Session 2 result and AIR list be declared?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The JEE Main Session 2 result, along with the combined All India Rank (AIR), category-wise ranks, and cutoff for JEE Advanced 2027, is released by late April 2027."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1784,11 +1785,21 @@
     <main class="page-body" itemscope itemtype="https://schema.org/Article">
         <meta itemprop="headline" content="JEE Main Session 2 (April 2027) Complete Exam Guide">
         <meta itemprop="datePublished" content="2026-01-01">
-        <meta itemprop="dateModified" content="2026-12-07">
+        <meta itemprop="dateModified" content="2026-12-09">
         <div class="container">
             <div class="page-layout">
 
-                <!-- 1. OVERVIEW & IMPORTANCE OF SESSION 2 -->
+                
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>NTA JEE Main Information Bulletin</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- 1. OVERVIEW & IMPORTANCE OF SESSION 2 -->
                 <div class="info-card" id="session-2-overview">
                     <div class="info-card-header">
                         <div class="icon-wrap icon-blue"><i class="fas fa-info-circle"></i></div>
@@ -2274,6 +2285,49 @@
                         </div>
                     </div>
                 </div>
+                <!-- SESSION 1 TO SESSION 2 IMPROVEMENT ROADMAP -->
+                <div class="info-card" id="session2-improvement-guide">
+                    <div class="info-card-header">
+                        <div class="icon-wrap icon-teal"><i class="fas fa-chart-line"></i></div>
+                        <h2>Session 1 vs Session 2: Application Scenarios &amp; Score Jump Strategy</h2>
+                    </div>
+                    <div class="info-card-body">
+                        <p>Whether you appeared in Session 1 or are applying fresh for Session 2, follow the correct NTA workflow:</p>
+                        <ul>
+                            <li><strong>Already Appeared in Session 1?</strong> Do <strong>NOT</strong> create a new registration. Log in with your existing Session 1 Application Number and Password, select Session 2, verify exam city preferences, and pay only the Session 2 exam fee. Creating duplicate applications can lead to cancellation of both results.</li>
+                            <li><strong>Fresh Session 2 Candidate?</strong> Complete the full registration, document upload, and fee payment during the Session 2 window. Your single Session 2 NTA score will determine your CRL.</li>
+                            <li><strong>Zero Risk in Appearing Twice:</strong> Because NTA takes the <strong>best of your two total percentiles</strong>, a lower score in Session 2 never harms your Session 1 rank.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official NTA Sources &amp; Editorial Note</h2>
+                    <p>Session 2 registration rules for existing vs fresh candidates and best-score merging policies are verified against official NTA JEE Main notices.</p>
+                    <div class="sources-grid">
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA JEE Main Portal<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://nta.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA Public Notices<small>nta.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Counselling Portal<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://csab.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>CSAB Special Rounds<small>csab.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational portal and is not affiliated with NTA, JoSAA, CSAB, or the Ministry of Education. Review our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a>.
+                    </p>
+                </div>
+
+
 
                 <!-- 9. RELATED PAGES -->
                 <div class="related-pages-card" id="related-pages">

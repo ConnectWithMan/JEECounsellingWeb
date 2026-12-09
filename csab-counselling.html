@@ -49,7 +49,7 @@
     <meta property="og:site_name" content="JEE 2027" />
     <meta property="og:locale" content="en_IN" />
     <meta property="article:published_time" content="2026-01-01T00:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-08-29T12:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-09T11:20:00+05:30" />
     <meta property="article:section" content="Counselling" />
     <meta property="article:tag" content="CSAB Counselling 2027" />
     <meta property="article:tag" content="CSAB Special Round" />
@@ -85,175 +85,176 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/csab-counselling#webpage",
+      "url": "https://jeecounselling.com/csab-counselling",
+      "name": "CSAB Counselling 2027 – Special Rounds, Schedule, Registration, Fees & Eligibility | JEE Counselling",
+      "description": "Exhaustive guide to CSAB 2027 Special Rounds: registration steps, eligibility categories, fresh choice locking, participation fee structure, willingness options and cutoff analysis.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/csab-counselling#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Counselling",
+            "item": "https://jeecounselling.com/josaa-counselling"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "CSAB Counselling",
+            "item": "https://jeecounselling.com/csab-counselling"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jeecounselling.com/csab-counselling#article",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/csab-counselling#webpage"
+      },
+      "headline": "CSAB Counselling 2027 – Complete Special Rounds Guide: Process, Fees & Vacancies",
+      "description": "Comprehensive manual for CSAB 2027 Special Rounds allocation for vacant seats in NITs, IIITs, and GFTIs.",
+      "url": "https://jeecounselling.com/csab-counselling",
+      "datePublished": "2026-01-01T00:00:00+05:30",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jeecounselling.com/csab-counselling#webpage"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/jee-main.webp"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://jeecounselling.com/csab-counselling#howto-register",
+      "name": "How to Register and Fill Choices in CSAB Special Rounds 2027",
+      "description": "Step-by-step procedure to participate in CSAB 2027 Special Rounds.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/csab-counselling#webpage"
+      },
+      "step": [
         {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
+          "@type": "HowToStep",
+          "name": "Register on CSAB Official Portal",
+          "text": "Visit csab.nic.in and login using your JEE Main 2027 Application Number and password."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Pay CSAB Special Round Participation Fee",
+          "text": "Pay ₹44,000 (GEN/OBC) or ₹24,000 (SC/ST/PwD), or adjusted differential fee if JoSAA SAF/PAF was already paid."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Fill and Arrange Fresh Choices",
+          "text": "Select institute and branch combinations from the vacant seats matrix. Previous JoSAA choices are nullified."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Lock Choices Before Cutoff",
+          "text": "Lock and download your choice list before the announced closing deadline."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Check Special Round Allotment & Exercise Willingness",
+          "text": "View allotment results and submit Freeze, Float, Slide, Surrender & Participate, or Exit decision."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/csab-counselling#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/csab-counselling#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is CSAB Counselling and how is it different from JoSAA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CSAB (Central Seat Allocation Board) conducts special rounds after all JoSAA rounds conclude to fill remaining vacant seats exclusively in the NIT+ system (NITs, IIITs, IIEST, GFTIs). IITs do not participate in CSAB."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
+          "@type": "Question",
+          "name": "Can I participate in CSAB if I already accepted a seat in JoSAA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Candidates retaining an allotted seat in the NIT+ system by paying JoSAA SAF and PAF can participate in CSAB. Your JoSAA seat remains safely secured while you compete for higher preferences."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/csab-counselling#webpage",
-          "url": "https://jeecounselling.com/csab-counselling",
-          "name": "CSAB Counselling 2027 – Special Rounds, Schedule, Registration, Fees & Eligibility | JEE Counselling",
-          "description": "Exhaustive guide to CSAB 2027 Special Rounds: registration steps, eligibility categories, fresh choice locking, participation fee structure, willingness options and cutoff analysis.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
-          },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/csab-counselling#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Counselling",
-                "item": "https://jeecounselling.com/josaa-counselling"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "CSAB Counselling",
-                "item": "https://jeecounselling.com/csab-counselling"
-              }
-            ]
+          "@type": "Question",
+          "name": "Can candidates who never registered for JoSAA apply for CSAB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Any candidate with a valid JEE Main 2027 rank who satisfies Class 12 eligibility criteria can register freshly for CSAB Special Rounds, regardless of whether they registered for JoSAA."
           }
         },
         {
-          "@type": "Article",
-          "@id": "https://jeecounselling.com/csab-counselling#article",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/csab-counselling#webpage"
-          },
-          "headline": "CSAB Counselling 2027 – Complete Special Rounds Guide: Process, Fees & Vacancies",
-          "description": "Comprehensive manual for CSAB 2027 Special Rounds allocation for vacant seats in NITs, IIITs, and GFTIs.",
-          "url": "https://jeecounselling.com/csab-counselling",
-          "datePublished": "2026-01-01T00:00:00+05:30",
-          "dateModified": "2026-08-29T12:00:00+05:30",
-          "author": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://jeecounselling.com/csab-counselling#webpage"
-          },
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/jee-main.webp"
+          "@type": "Question",
+          "name": "What is the CSAB 2027 participation fee?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The registration and participation fee is ₹44,000 for GEN/GEN-EWS/OBC-NCL (includes ₹5,000 non-refundable processing fee) and ₹24,000 for SC/ST/PwD candidates. Candidates who already paid JoSAA SAF/PAF only pay a nominal fee or adjusted differential."
           }
         },
         {
-          "@type": "HowTo",
-          "@id": "https://jeecounselling.com/csab-counselling#howto-register",
-          "name": "How to Register and Fill Choices in CSAB Special Rounds 2027",
-          "description": "Step-by-step procedure to participate in CSAB 2027 Special Rounds.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/csab-counselling#webpage"
-          },
-          "step": [
-            {
-              "@type": "HowToStep",
-              "name": "Register on CSAB Official Portal",
-              "text": "Visit csab.nic.in and login using your JEE Main 2027 Application Number and password."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Pay CSAB Special Round Participation Fee",
-              "text": "Pay ₹44,000 (GEN/OBC) or ₹24,000 (SC/ST/PwD), or adjusted differential fee if JoSAA SAF/PAF was already paid."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Fill and Arrange Fresh Choices",
-              "text": "Select institute and branch combinations from the vacant seats matrix. Previous JoSAA choices are nullified."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Lock Choices Before Cutoff",
-              "text": "Lock and download your choice list before the announced closing deadline."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Check Special Round Allotment & Exercise Willingness",
-              "text": "View allotment results and submit Freeze, Float, Slide, Surrender & Participate, or Exit decision."
-            }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/csab-counselling#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/csab-counselling#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is CSAB Counselling and how is it different from JoSAA?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "CSAB (Central Seat Allocation Board) conducts special rounds after all JoSAA rounds conclude to fill remaining vacant seats exclusively in the NIT+ system (NITs, IIITs, IIEST, GFTIs). IITs do not participate in CSAB."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I participate in CSAB if I already accepted a seat in JoSAA?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Candidates retaining an allotted seat in the NIT+ system by paying JoSAA SAF and PAF can participate in CSAB. Your JoSAA seat remains safely secured while you compete for higher preferences."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can candidates who never registered for JoSAA apply for CSAB?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Any candidate with a valid JEE Main 2027 rank who satisfies Class 12 eligibility criteria can register freshly for CSAB Special Rounds, regardless of whether they registered for JoSAA."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the CSAB 2027 participation fee?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The registration and participation fee is ₹44,000 for GEN/GEN-EWS/OBC-NCL (includes ₹5,000 non-refundable processing fee) and ₹24,000 for SC/ST/PwD candidates. Candidates who already paid JoSAA SAF/PAF only pay a nominal fee or adjusted differential."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What happens if no seat is allotted to me in CSAB?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "If no seat is allotted in both Special Round 1 and Special Round 2, the participation fee (minus the ₹5,000 non-refundable processing fee) is automatically refunded to your registered bank account."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "What happens if no seat is allotted to me in CSAB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If no seat is allotted in both Special Round 1 and Special Round 2, the participation fee (minus the ₹5,000 non-refundable processing fee) is automatically refunded to your registered bank account."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1277,11 +1278,21 @@
     <main class="page-body" itemscope itemtype="https://schema.org/Article">
         <meta itemprop="headline" content="CSAB Counselling 2027 – Special Rounds Guide">
         <meta itemprop="datePublished" content="2026-01-01">
-        <meta itemprop="dateModified" content="2026-08-29">
+        <meta itemprop="dateModified" content="2026-12-09">
         <div class="container">
             <div class="page-layout">
 
-                <!-- MAIN CONTENT -->
+                
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>CSAB Official Rules</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- MAIN CONTENT -->
                 <div>
 
                     <!-- 1. OVERVIEW -->
@@ -1651,6 +1662,33 @@
                             </div>
                         </div>
                     </div>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official CSAB & JoSAA Portals</h2>
+                    <p>CSAB Special Round, NEUT, and fee-transfer policies are verified against official Central Seat Allocation Board (CSAB) information brochures.</p>
+                    <div class="sources-grid">
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Official Portal<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://csab.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>CSAB Official Portal<small>csab.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeeadv.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JEE Advanced Portal<small>jeeadv.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA JEE Main Portal<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational resource and is not affiliated with NTA, JAB, JoSAA, CSAB, or the Ministry of Education. Read our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a> before final form or choice locking.
+                    </p>
+                </div>
+
 
                     <!-- 7. RELATED COUNSELLING PAGES -->
                     <div class="related-pages-card">
@@ -1691,6 +1729,34 @@
                             </a>
                         </div>
                     </div>
+                <!-- JOSAA VS CSAB DECISION MATRIX -->
+                <div class="info-card" id="josaa-vs-csab">
+                    <div class="info-card-header">
+                        <div class="icon-wrap icon-orange"><i class="fas fa-balance-scale"></i></div>
+                        <h2>Should You Enter CSAB Special Rounds? Fee Transfer &amp; Seat Risk Rules</h2>
+                    </div>
+                    <div class="info-card-body">
+                        <p><strong>CSAB Special Rounds</strong> fill vacant seats across NITs, IIITs, and GFTIs (never IITs) after JoSAA concludes. Knowing whether your existing JoSAA seat stays safe depends on your exact status:</p>
+                        <div class="table-scroll">
+                            <table class="styled-table">
+                                <thead>
+                                    <tr>
+                                        <th>Your JoSAA Status</th>
+                                        <th>Can You Join CSAB?</th>
+                                        <th>What Happens to Your JoSAA Seat &amp; Fee?</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td><strong>No Seat Allotted in JoSAA</strong></td><td>Yes (Fresh Participation)</td><td>Pay CSAB Special Round Enrollment Fee (~Rs. 45,000 Gen/OBC/EWS; ~Rs. 25,000 SC/ST/PwD).</td></tr>
+                                    <tr><td><strong>Accepted NIT+ Seat &amp; Paid SAF + PAF</strong></td><td>Yes (Retain &amp; Upgrade)</td><td>Your JoSAA seat remains <strong>safe</strong> unless you are allotted a higher choice in CSAB; previously paid SAF+PAF adjusts automatically.</td></tr>
+                                    <tr><td><strong>Allotted Seat in JoSAA but Did Not Pay SAF / Withdrew</strong></td><td>Yes</td><td>Previous JoSAA seat is already gone; you participate afresh in CSAB.</td></tr>
+                                    <tr><td><strong>Accepted an IIT Seat in JoSAA</strong></td><td>No (for that seat)</td><td>IITs do not participate in CSAB; withdrawing after IIT Round 5 cutoff forfeits fee and future JEE Advanced eligibility.</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
 
                     <!-- 8. FAQS -->
                     <div class="info-card" id="faqs">

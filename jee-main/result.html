@@ -49,7 +49,7 @@
     <meta property="og:site_name" content="JEE Counselling" />
     <meta property="og:locale" content="en_IN" />
     <meta property="article:published_time" content="2026-01-01T00:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-12-07T00:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-09T11:20:00+05:30" />
     <meta property="article:section" content="JEE Main" />
 
     <!-- Twitter Card -->
@@ -82,183 +82,184 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "url": "https://jeecounselling.com",
+      "name": "JEE Counselling",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/jee-main/result#webpage",
+      "url": "https://jeecounselling.com/jee-main/result",
+      "name": "JEE Main Result 2027: Scorecard, Percentile vs Marks, Cutoff for JEE Advanced & AIR Rank List",
+      "description": "Download NTA JEE Main 2027 Scorecard online. Check Session 1 and 2 result release schedule, percentile calculation, marks vs percentile, category qualifying cutoffs, and All India Ranks.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/jee-main/result#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JEE Main",
+            "item": "https://jeecounselling.com/jee-main"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Result",
+            "item": "https://jeecounselling.com/jee-main/result"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jeecounselling.com/jee-main/result#article",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-main/result#webpage"
+      },
+      "headline": "JEE Main Result 2027: Scorecard Download, Normalization, Marks vs Percentile & AIR Rank List",
+      "description": "Detailed guide on NTA JEE Main 2027 Result: how to download scorecard, understanding NTA percentile normalization, expected category cutoffs for JEE Advanced, and JoSAA counselling steps.",
+      "url": "https://jeecounselling.com/jee-main/result",
+      "datePublished": "2026-01-01T00:00:00+05:30",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jeecounselling.com/jee-main/result#webpage"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/jee-main.webp"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://jeecounselling.com/jee-main/result#howto-check-result",
+      "name": "How to Check & Download NTA JEE Main 2027 Scorecard",
+      "description": "Step-by-step instructions to check and download your official JEE Main 2027 Result and scorecard from the NTA portal.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-main/result#webpage"
+      },
+      "step": [
         {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
+          "@type": "HowToStep",
+          "name": "Visit Official Portal",
+          "text": "Navigate to the official NTA JEE Main examination website at jeemain.nta.nic.in."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Click on Scorecard Link",
+          "text": "Click on the active link labeled 'JEE Main 2027 Session 1 / Session 2 Scorecard Download'."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Enter Login Credentials",
+          "text": "Provide your Application Number, Date of Birth (or Password), and the Security PIN displayed on screen."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Submit and View Result",
+          "text": "Click 'Submit' to view your subject-wise NTA Percentile Score, Total Score, and All India Rank."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Download & Print",
+          "text": "Download the PDF scorecard and take at least 3-4 physical printouts for JoSAA/CSAB counselling."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/jee-main/result#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-main/result#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is the final JEE Main rank calculated if I appear in both Session 1 and Session 2?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If a candidate appears in both Session 1 and Session 2, NTA considers the best of the two Total NTA Percentile Scores for compiling the final All India Rank (AIR) list and determining JEE Advanced eligibility."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "url": "https://jeecounselling.com",
-          "name": "JEE Counselling",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
+          "@type": "Question",
+          "name": "What is the difference between JEE Main raw marks and NTA percentile score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Raw marks represent the absolute total marks scored (out of 300). NTA percentile score reflects your relative performance among all candidates who appeared in your specific shift, normalized from 100 to 0 on a 7-decimal scale to ensure complete fairness across shifts of differing difficulty."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/jee-main/result#webpage",
-          "url": "https://jeecounselling.com/jee-main/result",
-          "name": "JEE Main Result 2027: Scorecard, Percentile vs Marks, Cutoff for JEE Advanced & AIR Rank List",
-          "description": "Download NTA JEE Main 2027 Scorecard online. Check Session 1 and 2 result release schedule, percentile calculation, marks vs percentile, category qualifying cutoffs, and All India Ranks.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
-          },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/jee-main/result#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "JEE Main",
-                "item": "https://jeecounselling.com/jee-main"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Result",
-                "item": "https://jeecounselling.com/jee-main/result"
-              }
-            ]
+          "@type": "Question",
+          "name": "When will NTA announce the JEE Main All India Ranks (AIR)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All India Ranks (both Common Rank List CRL and Category Ranks) along with the official cutoff for JEE Advanced 2027 are released along with the JEE Main Session 2 results."
           }
         },
         {
-          "@type": "Article",
-          "@id": "https://jeecounselling.com/jee-main/result#article",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-main/result#webpage"
-          },
-          "headline": "JEE Main Result 2027: Scorecard Download, Normalization, Marks vs Percentile & AIR Rank List",
-          "description": "Detailed guide on NTA JEE Main 2027 Result: how to download scorecard, understanding NTA percentile normalization, expected category cutoffs for JEE Advanced, and JoSAA counselling steps.",
-          "url": "https://jeecounselling.com/jee-main/result",
-          "datePublished": "2026-01-01T00:00:00+05:30",
-          "dateModified": "2026-12-07T00:00:00+05:30",
-          "author": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://jeecounselling.com/jee-main/result#webpage"
-          },
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/jee-main.webp"
+          "@type": "Question",
+          "name": "What is the expected qualifying cutoff percentile for JEE Advanced 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The expected cutoff percentile is approximately: General (UR): 93.2 - 93.8, GEN-EWS: 81.5 - 82.5, OBC-NCL: 79.5 - 80.5, SC: 60.0 - 61.5, ST: 46.5 - 48.0, and PwD: 0.0019 - 0.010."
           }
         },
         {
-          "@type": "HowTo",
-          "@id": "https://jeecounselling.com/jee-main/result#howto-check-result",
-          "name": "How to Check & Download NTA JEE Main 2027 Scorecard",
-          "description": "Step-by-step instructions to check and download your official JEE Main 2027 Result and scorecard from the NTA portal.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-main/result#webpage"
-          },
-          "step": [
-            {
-              "@type": "HowToStep",
-              "name": "Visit Official Portal",
-              "text": "Navigate to the official NTA JEE Main examination website at jeemain.nta.nic.in."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Click on Scorecard Link",
-              "text": "Click on the active link labeled 'JEE Main 2027 Session 1 / Session 2 Scorecard Download'."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Enter Login Credentials",
-              "text": "Provide your Application Number, Date of Birth (or Password), and the Security PIN displayed on screen."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Submit and View Result",
-              "text": "Click 'Submit' to view your subject-wise NTA Percentile Score, Total Score, and All India Rank."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Download & Print",
-              "text": "Download the PDF scorecard and take at least 3-4 physical printouts for JoSAA/CSAB counselling."
-            }
-          ]
+          "@type": "Question",
+          "name": "What should I do if I forget my JEE Main Application Number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can retrieve your Application Number on jeemain.nta.nic.in by clicking 'Forgot Application Number', entering your Candidate Name, Father's Name, Mother's Name, Date of Birth, and registered Mobile Number/Email."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/jee-main/result#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-main/result#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How is the final JEE Main rank calculated if I appear in both Session 1 and Session 2?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "If a candidate appears in both Session 1 and Session 2, NTA considers the best of the two Total NTA Percentile Scores for compiling the final All India Rank (AIR) list and determining JEE Advanced eligibility."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the difference between JEE Main raw marks and NTA percentile score?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Raw marks represent the absolute total marks scored (out of 300). NTA percentile score reflects your relative performance among all candidates who appeared in your specific shift, normalized from 100 to 0 on a 7-decimal scale to ensure complete fairness across shifts of differing difficulty."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "When will NTA announce the JEE Main All India Ranks (AIR)?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "All India Ranks (both Common Rank List CRL and Category Ranks) along with the official cutoff for JEE Advanced 2027 are released along with the JEE Main Session 2 results."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the expected qualifying cutoff percentile for JEE Advanced 2027?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The expected cutoff percentile is approximately: General (UR): 93.2 - 93.8, GEN-EWS: 81.5 - 82.5, OBC-NCL: 79.5 - 80.5, SC: 60.0 - 61.5, ST: 46.5 - 48.0, and PwD: 0.0019 - 0.010."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What should I do if I forget my JEE Main Application Number?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "You can retrieve your Application Number on jeemain.nta.nic.in by clicking 'Forgot Application Number', entering your Candidate Name, Father's Name, Mother's Name, Date of Birth, and registered Mobile Number/Email."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the tie-breaking rule if two candidates get the same total NTA percentile score?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "NTA resolves ties in the following priority: 1. Higher NTA Score in Mathematics, 2. Higher NTA Score in Physics, 3. Higher NTA Score in Chemistry, 4. Lower ratio of attempted incorrect answers to correct answers across all subjects, 5. Lower ratio in Mathematics, 6. Lower ratio in Physics, 7. Lower ratio in Chemistry, and 8. Age order / Application number sequence."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "What is the tie-breaking rule if two candidates get the same total NTA percentile score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NTA resolves ties in the following priority: 1. Higher NTA Score in Mathematics, 2. Higher NTA Score in Physics, 3. Higher NTA Score in Chemistry, 4. Lower ratio of attempted incorrect answers to correct answers across all subjects, 5. Lower ratio in Mathematics, 6. Lower ratio in Physics, 7. Lower ratio in Chemistry, and 8. Age order / Application number sequence."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1107,7 +1108,17 @@
     <main class="section">
         <div class="container">
 
-            <!-- Table of Contents -->
+            
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>NTA Normalization & Result Rules</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- Table of Contents -->
             <nav class="toc-card" aria-label="Table of Contents">
                 <div class="toc-title">
                     <i class="fas fa-list-ul"></i> Quick Navigation Table of Contents
@@ -1523,6 +1534,16 @@
                     Launch College Predictor <i class="fas fa-arrow-right"></i>
                 </a>
             </div>
+            <!-- BEST OF TWO & TIE BREAKER IMPLICATIONS -->
+            <section id="best-of-two-implications" class="content-card">
+                <h3><i class="fas fa-award"></i> Best-of-Two NTA Score Rule &amp; CRL vs Category Rank Usage</h3>
+                <p>If you appear in both Session 1 (January) and Session 2 (April), NTA computes your final All India Rank (CRL) using the <strong>higher of the two total NTA Percentile scores</strong>—not an average and not subject-wise best scores.</p>
+                <ul>
+                    <li><strong>Subject-wise Percentiles Do Not Mix:</strong> If your Session 1 total percentile is 98.42 and Session 2 is 97.90, your Session 1 scorecard in full is used for ranking, even if you scored higher in Maths in Session 2.</li>
+                    <li><strong>CRL vs Category Rank in JoSAA:</strong> Your <strong>CRL (Common Rank List)</strong> is used for OPEN seats and DASA/state counselling, while your <strong>Category Rank</strong> (EWS, OBC-NCL, SC, ST, PwD) is used by JoSAA/CSAB for reserved seats. Every candidate is always considered for OPEN seats first before category seats.</li>
+                </ul>
+            </section>
+
 
             <!-- FAQ Section -->
             <section id="faqs" class="faq-section">
@@ -1591,6 +1612,33 @@
                     </div>
                 </details>
             </section>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official NTA Sources &amp; Editorial Note</h2>
+                    <p>NTA percentile normalization formulas, Best-of-Two score merging, and CRL tie-breaking rules are verified against official NTA JEE Main result notices.</p>
+                    <div class="sources-grid">
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA JEE Main Portal<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://nta.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA Public Notices<small>nta.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Counselling Portal<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://csab.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>CSAB Special Rounds<small>csab.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational portal and is not affiliated with NTA, JoSAA, CSAB, or the Ministry of Education. Review our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a>.
+                    </p>
+                </div>
+
 
         </div>
     </main>

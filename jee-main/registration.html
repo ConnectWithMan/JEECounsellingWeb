@@ -50,7 +50,7 @@
     <meta property="og:site_name" content="JEE Counselling" />
     <meta property="og:locale" content="en_IN" />
     <meta property="article:published_time" content="2026-01-01T00:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-12-07T00:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-09T11:20:00+05:30" />
     <meta property="article:section" content="JEE Main" />
     <meta property="article:tag" content="JEE Main 2027 Registration" />
     <meta property="article:tag" content="NTA JEE Main" />
@@ -86,175 +86,176 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "url": "https://jeecounselling.com",
+      "name": "JEE Counselling",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/jee-main/registration#webpage",
+      "url": "https://jeecounselling.com/jee-main/registration",
+      "name": "JEE Main 2027 Registration: Check Dates, NTA Live Link, Process & Document Specifications",
+      "description": "Complete step-by-step guide to NTA JEE Main 2027 registration. Check Session 1 & Session 2 application dates, live portal link (jeemain.nta.nic.in), document specifications, fee structure, and FAQs.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/jee-main/registration#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JEE Main",
+            "item": "https://jeecounselling.com/jee-main"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Registration",
+            "item": "https://jeecounselling.com/jee-main/registration"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jeecounselling.com/jee-main/registration#article",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-main/registration#webpage"
+      },
+      "headline": "JEE Main 2027 Registration: Check Dates, NTA Live Link & Process",
+      "description": "Complete guide to NTA JEE Main 2027 registration covering Session 1 and Session 2 dates, live portal links, step-by-step form submission, required documents, fee details, and FAQs.",
+      "url": "https://jeecounselling.com/jee-main/registration",
+      "datePublished": "2026-01-01T00:00:00+05:30",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jeecounselling.com/jee-main/registration#webpage"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/jee-main.webp"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://jeecounselling.com/jee-main/registration#howto-registration",
+      "name": "Steps to Fill Out JEE Main 2027 Registration Form",
+      "description": "Step-by-step process to apply online for JEE Main 2027 on the official NTA portal.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-main/registration#webpage"
+      },
+      "step": [
         {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
+          "@type": "HowToStep",
+          "name": "Visit Official Portal & Register",
+          "text": "Go to jeemain.nta.nic.in, click New Candidate Register Here, provide basic details, mobile number, and email ID to generate Application Number and Password."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Fill Application Form Details",
+          "text": "Log in using credentials and enter personal, academic, examination city preferences (up to 4 choices), and question paper medium."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Upload Required Documents",
+          "text": "Upload scanned clear passport photograph (10-200 KB) and signature (4-30 KB) strictly following NTA specifications."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Pay Application Fee Online",
+          "text": "Pay online via Net Banking, Credit Card, Debit Card, or UPI according to candidate category and number of sessions chosen."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Download Confirmation Page",
+          "text": "Download, save, and print the NTA application confirmation page for future reference."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/jee-main/registration#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/jee-main/registration#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When will JEE Main 2027 registration start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The JEE Main 2027 Session 1 registration begins on October 24, 2026 and closes on November 22, 2026 on the official portal jeemain.nta.nic.in. Session 2 registration opens on January 05, 2027."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "url": "https://jeecounselling.com",
-          "name": "JEE Counselling",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
+          "@type": "Question",
+          "name": "What documents are required for JEE Main registration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Required documents include Aadhaar card (with matching name & DOB), Class 10 & 12 marksheets, passport-size photograph (10-200 KB), signature (4-30 KB), Category/PwD certificate (if applicable), and valid contact details."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/jee-main/registration#webpage",
-          "url": "https://jeecounselling.com/jee-main/registration",
-          "name": "JEE Main 2027 Registration: Check Dates, NTA Live Link, Process & Document Specifications",
-          "description": "Complete step-by-step guide to NTA JEE Main 2027 registration. Check Session 1 & Session 2 application dates, live portal link (jeemain.nta.nic.in), document specifications, fee structure, and FAQs.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
-          },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/jee-main/registration#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "JEE Main",
-                "item": "https://jeecounselling.com/jee-main"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Registration",
-                "item": "https://jeecounselling.com/jee-main/registration"
-              }
-            ]
+          "@type": "Question",
+          "name": "Can I apply for both sessions at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, candidates can apply for both Session 1 (January) and Session 2 (April) together during the initial window or register for Session 2 separately when its portal opens."
           }
         },
         {
-          "@type": "Article",
-          "@id": "https://jeecounselling.com/jee-main/registration#article",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-main/registration#webpage"
-          },
-          "headline": "JEE Main 2027 Registration: Check Dates, NTA Live Link & Process",
-          "description": "Complete guide to NTA JEE Main 2027 registration covering Session 1 and Session 2 dates, live portal links, step-by-step form submission, required documents, fee details, and FAQs.",
-          "url": "https://jeecounselling.com/jee-main/registration",
-          "datePublished": "2026-01-01T00:00:00+05:30",
-          "dateModified": "2026-12-07T00:00:00+05:30",
-          "author": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://jeecounselling.com/jee-main/registration#webpage"
-          },
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/jee-main.webp"
+          "@type": "Question",
+          "name": "What are the steps involved in applying for JEE Main 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The application process consists of 3 core stages: 1) Online Registration & credential generation, 2) Filling personal and academic details along with document upload, and 3) Online Fee Payment & confirmation page download."
           }
         },
         {
-          "@type": "HowTo",
-          "@id": "https://jeecounselling.com/jee-main/registration#howto-registration",
-          "name": "Steps to Fill Out JEE Main 2027 Registration Form",
-          "description": "Step-by-step process to apply online for JEE Main 2027 on the official NTA portal.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-main/registration#webpage"
-          },
-          "step": [
-            {
-              "@type": "HowToStep",
-              "name": "Visit Official Portal & Register",
-              "text": "Go to jeemain.nta.nic.in, click New Candidate Register Here, provide basic details, mobile number, and email ID to generate Application Number and Password."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Fill Application Form Details",
-              "text": "Log in using credentials and enter personal, academic, examination city preferences (up to 4 choices), and question paper medium."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Upload Required Documents",
-              "text": "Upload scanned clear passport photograph (10-200 KB) and signature (4-30 KB) strictly following NTA specifications."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Pay Application Fee Online",
-              "text": "Pay online via Net Banking, Credit Card, Debit Card, or UPI according to candidate category and number of sessions chosen."
-            },
-            {
-              "@type": "HowToStep",
-              "name": "Download Confirmation Page",
-              "text": "Download, save, and print the NTA application confirmation page for future reference."
-            }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/jee-main/registration#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/jee-main/registration#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "When will JEE Main 2027 registration start?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The JEE Main 2027 Session 1 registration begins on October 24, 2026 and closes on November 22, 2026 on the official portal jeemain.nta.nic.in. Session 2 registration opens on January 05, 2027."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What documents are required for JEE Main registration?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Required documents include Aadhaar card (with matching name & DOB), Class 10 & 12 marksheets, passport-size photograph (10-200 KB), signature (4-30 KB), Category/PwD certificate (if applicable), and valid contact details."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I apply for both sessions at once?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, candidates can apply for both Session 1 (January) and Session 2 (April) together during the initial window or register for Session 2 separately when its portal opens."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What are the steps involved in applying for JEE Main 2027?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The application process consists of 3 core stages: 1) Online Registration & credential generation, 2) Filling personal and academic details along with document upload, and 3) Online Fee Payment & confirmation page download."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What happens if there is a mismatch in Aadhaar card details?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Mismatched details between Aadhaar card and Class 10 marksheet can cause application rejection. Candidates must update their Aadhaar card details beforehand to avoid last-minute issues."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "What happens if there is a mismatch in Aadhaar card details?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mismatched details between Aadhaar card and Class 10 marksheet can cause application rejection. Candidates must update their Aadhaar card details beforehand to avoid last-minute issues."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1287,11 +1288,21 @@
     <main class="page-body" itemscope itemtype="https://schema.org/Article">
         <meta itemprop="headline" content="JEE Main 2027 Registration Guide">
         <meta itemprop="datePublished" content="2026-01-01">
-        <meta itemprop="dateModified" content="2026-12-07">
+        <meta itemprop="dateModified" content="2026-12-09">
         <div class="container">
             <div class="page-layout">
 
-                <!-- 1. OVERVIEW & HIGHLIGHTS -->
+                
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>NTA JEE Main Information Bulletin</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- 1. OVERVIEW & HIGHLIGHTS -->
                 <div class="info-card" id="overview">
                     <div class="info-card-header">
                         <div class="icon-wrap icon-blue"><i class="fas fa-info-circle"></i></div>
@@ -1665,7 +1676,23 @@
                 </div>
 
                 <!-- 7. FREQUENTLY ASKED QUESTIONS -->
-                <div class="info-card" id="faqs">
+                
+                <!-- IDENTITY VERIFICATION & COMMON ERRORS -->
+                <div class="info-card" id="identity-verification-tips">
+                    <div class="info-card-header">
+                        <div class="icon-wrap icon-teal"><i class="fas fa-id-card"></i></div>
+                        <h2>DigiLocker / ABC ID / Aadhaar Verification &amp; Common Registration Fixes</h2>
+                    </div>
+                    <div class="info-card-body">
+                        <p>NTA uses automated identity matching during JEE Main registration. Resolve these common bottlenecks before starting:</p>
+                        <ul>
+                            <li><strong>Name or DOB Mismatch with Aadhaar:</strong> Your JEE Main form must match your <strong>Class 10 Board Certificate</strong>. If your Aadhaar has a spelling difference or initials mismatch, either update Aadhaar first or select Passport/PAN/ABC ID/DigiLocker verification during login creation.</li>
+                            <li><strong>Payment Pending / Deducted Twice:</strong> If bank funds are deducted but the Confirmation Page is not generated, wait 24 hours for auto-reconciliation before retrying. Duplicate fee payments are auto-refunded by NTA after registration closes.</li>
+                            <li><strong>Download Confirmation Page Immediately:</strong> Registration is only complete once the Confirmation Page PDF (showing Application Number and Fee Receipt) is generated and saved.</li>
+                        </ul>
+                    </div>
+                </div>
+<div class="info-card" id="faqs">
                     <div class="info-card-header">
                         <div class="icon-wrap icon-purple"><i class="fas fa-question-circle"></i></div>
                         <h2>7.0 Frequently Asked Questions (FAQs) - JEE Main Registration</h2>
@@ -1731,6 +1758,33 @@
                         </div>
                     </div>
                 </div>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official NTA Sources &amp; Editorial Note</h2>
+                    <p>Aadhaar/DigiLocker/ABC ID verification steps and fee payment rules are verified against NTA's official JEE Main registration instructions.</p>
+                    <div class="sources-grid">
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA JEE Main Portal<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://nta.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA Public Notices<small>nta.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Counselling Portal<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://csab.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>CSAB Special Rounds<small>csab.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational portal and is not affiliated with NTA, JoSAA, CSAB, or the Ministry of Education. Review our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a>.
+                    </p>
+                </div>
+
 
                 <!-- RELATED PAGES SECTION -->
                 <div class="related-pages-card" id="related-pages">

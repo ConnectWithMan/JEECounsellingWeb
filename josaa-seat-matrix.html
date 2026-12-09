@@ -49,7 +49,7 @@
     <meta property="og:site_name" content="JEE Counselling" />
     <meta property="og:locale" content="en_IN" />
     <meta property="article:published_time" content="2027-01-01T00:00:00+05:30" />
-    <meta property="article:modified_time" content="2027-07-20T00:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-09T11:20:00+05:30" />
     <meta property="article:section" content="Counselling" />
     <meta property="article:tag" content="JoSAA Seat Matrix" />
     <meta property="article:tag" content="Engineering Seats" />
@@ -84,121 +84,122 @@
     <!-- Unified Structured Data: @graph Schema -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jeecounselling.com/#organization",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jeecounselling.com/logo.png",
+        "width": "512",
+        "height": "512"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jeecounselling.com/#website",
+      "name": "JEE Counselling",
+      "url": "https://jeecounselling.com",
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jeecounselling.com/josaa-seat-matrix#webpage",
+      "url": "https://jeecounselling.com/josaa-seat-matrix",
+      "name": "JoSAA Seat Matrix 2027 – Total Seats in IITs, NITs, IIITs & GFTIs | JEE Counselling",
+      "description": "Complete breakdown of 59,500+ seats in 121+ institutes participating in JoSAA 2027 including category-wise quotas, female supernumerary seats and branch capacities.",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/#website"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://jeecounselling.com/josaa-seat-matrix#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jeecounselling.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JoSAA Seat Matrix",
+            "item": "https://jeecounselling.com/josaa-seat-matrix"
+          }
+        ]
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jeecounselling.com/josaa-seat-matrix#article",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/josaa-seat-matrix#webpage"
+      },
+      "headline": "JoSAA Seat Matrix 2027 – Total Seats & Category Distribution",
+      "description": "Detailed analysis of seat distribution in 23 IITs, 32 NITs, 26 IIITs, and 40 GFTIs.",
+      "url": "https://jeecounselling.com/josaa-seat-matrix",
+      "datePublished": "2027-01-01T00:00:00+05:30",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://jeecounselling.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jeecounselling.com/josaa-seat-matrix#webpage"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jeecounselling.com/josaa-seat-matrix#faq",
+      "isPartOf": {
+        "@id": "https://jeecounselling.com/josaa-seat-matrix#webpage"
+      },
+      "mainEntity": [
         {
-          "@type": "Organization",
-          "@id": "https://jeecounselling.com/#organization",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://jeecounselling.com/logo.png",
-            "width": "512",
-            "height": "512"
+          "@type": "Question",
+          "name": "What is the total number of seats in JoSAA 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JoSAA 2027 offers approximately 59,500+ undergraduate engineering, architecture, and BS seats across 121 participating institutes, including ~17,740 seats in 23 IITs, ~24,200 seats in 32 NITs, ~8,500 seats in 26 IIITs, and ~9,100 seats in 40 GFTIs."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://jeecounselling.com/#website",
-          "name": "JEE Counselling",
-          "url": "https://jeecounselling.com",
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
+          "@type": "Question",
+          "name": "What are Female Supernumerary Seats in JoSAA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Female Supernumerary Seats are additional seats created specifically for female candidates to ensure a minimum of 20% female enrollment in IITs and NITs. These seats do not reduce the number of seats available in the Gender-Neutral pool."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://jeecounselling.com/josaa-seat-matrix#webpage",
-          "url": "https://jeecounselling.com/josaa-seat-matrix",
-          "name": "JoSAA Seat Matrix 2027 – Total Seats in IITs, NITs, IIITs & GFTIs | JEE Counselling",
-          "description": "Complete breakdown of 59,500+ seats in 121+ institutes participating in JoSAA 2027 including category-wise quotas, female supernumerary seats and branch capacities.",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/#website"
-          },
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "@id": "https://jeecounselling.com/josaa-seat-matrix#breadcrumb",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://jeecounselling.com"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "JoSAA Seat Matrix",
-                "item": "https://jeecounselling.com/josaa-seat-matrix"
-              }
-            ]
+          "@type": "Question",
+          "name": "How does Home State (HS) vs Other State (OS) quota work in NITs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the 32 NITs, 50% of the seats in every branch are reserved for candidates who completed Class 12 from that state (Home State Quota), while the remaining 50% are open to candidates from across India (Other State Quota). In IITs and IIITs, all seats are All India (AI) seats."
           }
         },
         {
-          "@type": "Article",
-          "@id": "https://jeecounselling.com/josaa-seat-matrix#article",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/josaa-seat-matrix#webpage"
-          },
-          "headline": "JoSAA Seat Matrix 2027 – Total Seats & Category Distribution",
-          "description": "Detailed analysis of seat distribution in 23 IITs, 32 NITs, 26 IIITs, and 40 GFTIs.",
-          "url": "https://jeecounselling.com/josaa-seat-matrix",
-          "datePublished": "2027-01-01T00:00:00+05:30",
-          "dateModified": "2027-07-20T12:00:00+05:30",
-          "author": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://jeecounselling.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://jeecounselling.com/josaa-seat-matrix#webpage"
+          "@type": "Question",
+          "name": "What is the category-wise reservation percentage in JoSAA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The statutory reservation is: GEN-EWS (10%), OBC-NCL (27%), SC (15%), ST (7.5%), with 5% horizontal reservation for PwD candidates across all categories."
           }
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://jeecounselling.com/josaa-seat-matrix#faq",
-          "isPartOf": {
-            "@id": "https://jeecounselling.com/josaa-seat-matrix#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is the total number of seats in JoSAA 2027?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "JoSAA 2027 offers approximately 59,500+ undergraduate engineering, architecture, and BS seats across 121 participating institutes, including ~17,740 seats in 23 IITs, ~24,200 seats in 32 NITs, ~8,500 seats in 26 IIITs, and ~9,100 seats in 40 GFTIs."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What are Female Supernumerary Seats in JoSAA?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Female Supernumerary Seats are additional seats created specifically for female candidates to ensure a minimum of 20% female enrollment in IITs and NITs. These seats do not reduce the number of seats available in the Gender-Neutral pool."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How does Home State (HS) vs Other State (OS) quota work in NITs?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "In the 32 NITs, 50% of the seats in every branch are reserved for candidates who completed Class 12 from that state (Home State Quota), while the remaining 50% are open to candidates from across India (Other State Quota). In IITs and IIITs, all seats are All India (AI) seats."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the category-wise reservation percentage in JoSAA?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The statutory reservation is: GEN-EWS (10%), OBC-NCL (27%), SC (15%), ST (7.5%), with 5% horizontal reservation for PwD candidates across all categories."
-              }
-            }
-          ]
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>
@@ -1268,11 +1269,21 @@
     <main class="page-body" itemscope itemtype="https://schema.org/Article">
         <meta itemprop="headline" content="JoSAA Seat Matrix 2027 – Total Seats & Quotas">
         <meta itemprop="datePublished" content="2027-01-01">
-        <meta itemprop="dateModified" content="2027-07-20">
+        <meta itemprop="dateModified" content="2026-12-09">
         <div class="container">
             <div class="page-layout">
 
-                <!-- MAIN CONTENT -->
+                
+                <!-- E-E-A-T Editorial Verification Bar -->
+                <div class="editorial-trust-bar" aria-label="Editorial verification details">
+                    <div class="editorial-trust-meta">
+                        <span class="editorial-trust-item"><i class="fas fa-user-check"></i> <span>Reviewed by <strong>JEE Counselling Editorial Team</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-university"></i> <span>Source: <strong>JoSAA Seat Matrix Archives</strong></span></span>
+                        <span class="editorial-trust-item"><i class="fas fa-calendar-check"></i> <span>Verified: <strong>Dec 2026 (2027 Cycle)</strong></span></span>
+                    </div>
+                    <a href="/about#editorial-standards" class="editorial-badge"><i class="fas fa-shield-alt"></i> Editorial Standards</a>
+                </div>
+<!-- MAIN CONTENT -->
                 <div>
 
                     <!-- 1. OVERVIEW & HIGHLIGHTS -->
@@ -1687,6 +1698,22 @@
                             <i class="fas fa-th"></i>
                         </div>
                     </div>
+                <!-- SEAT POOL CONVERSION & SUPERNUMERARY RULES -->
+                <div class="info-card" id="seat-pool-rules">
+                    <div class="info-card-header">
+                        <div class="icon-wrap icon-teal"><i class="fas fa-layer-group"></i></div>
+                        <h2>How Seat Pools, Female Supernumerary &amp; PwD Quotas Affect Cutoffs</h2>
+                    </div>
+                    <div class="info-card-body">
+                        <p>Reading the JoSAA Seat Matrix correctly requires understanding how seats are partitioned across gender, domicile, and horizontal reservation pools:</p>
+                        <ul>
+                            <li><strong>Gender-Neutral vs Female-Only (Supernumerary):</strong> Both male and female candidates compete for Gender-Neutral seats first. Only if a female candidate does not secure a higher-preference Gender-Neutral seat is she considered for the <strong>20% Female-Only Supernumerary pool</strong>—meaning female candidates effectively have two allotment passes.</li>
+                            <li><strong>50% Home State (HS) vs 50% Other State (OS) in NITs:</strong> Your Home State is determined strictly by the <strong>state where you passed Class 12</strong>, not your permanent address or Aadhaar state. In states with lower competition or large NITs, HS closing ranks can be 2x–3x more relaxed than OS closing ranks.</li>
+                            <li><strong>Unfilled PwD / Category Conversion:</strong> Under JoSAA rules, unfilled PwD seats within a category revert to the corresponding non-PwD category pool in later rounds, and unfilled GEN-EWS/OBC-NCL seats (after exhausting the merit list) may convert to OPEN in the final round for NIT+ institutions.</li>
+                        </ul>
+                    </div>
+                </div>
+
 
                     <!-- 8. FAQS -->
                     <div class="info-card" id="faqs">
@@ -1736,6 +1763,33 @@
                             </div>
                         </div>
                     </div>
+                <!-- OFFICIAL SOURCES & EDITORIAL TRANSPARENCY (E-E-A-T) -->
+                <div class="trust-sources-card" id="official-sources">
+                    <h2><i class="fas fa-shield-alt" style="color:var(--primary);"></i> Official JoSAA Seat Matrix & Reservation Portals</h2>
+                    <p>Institute-wise intake, supernumerary female seats, and Home State/Other State ratios are verified against official JoSAA seat matrix publications.</p>
+                    <div class="sources-grid">
+                        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JoSAA Official Portal<small>josaa.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://csab.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>CSAB Official Portal<small>csab.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeeadv.ac.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>JEE Advanced Portal<small>jeeadv.ac.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="source-link-item">
+                            <span>NTA JEE Main Portal<small>jeemain.nta.nic.in</small></span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="editorial-disclaimer-note">
+                        <strong>Editorial Independence:</strong> JEE Counselling (jeecounselling.com) is an independent educational resource and is not affiliated with NTA, JAB, JoSAA, CSAB, or the Ministry of Education. Read our <a href="/about#editorial-standards">Verification Methodology</a> and <a href="/disclaimer">Disclaimer</a> before final form or choice locking.
+                    </p>
+                </div>
+
 
                     <!-- RELATED PAGES SECTION -->
                     <div class="related-pages-card">
