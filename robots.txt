@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Allow all CSS, JS, and image assets for proper rendering
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.webp$
+Allow: /*.png$
+Allow: /*.ico$
+
+# Canonical XML Sitemap
+Sitemap: https://jeecounselling.com/sitemap.xml

@@ -399,7 +399,7 @@ const NAVBAR_HTML = `
   <div class="container nav-container">
     <a href="/" class="nav-logo">
       <img src="https://jeecounselling.com/logo.png" alt="JEE Counselling Logo" width="40" height="40">
-      JEE Counselling
+      JEE 2027
     </a>
 
     <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
